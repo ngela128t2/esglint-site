@@ -66,4 +66,24 @@
   var dense = document.createElement('link');
   dense.rel = 'stylesheet'; dense.href = new URL('dense.css', document.currentScript.src).href;
   document.head.appendChild(dense);
+  var newsroom = document.querySelector('link[data-newsroom]') || document.createElement('link');
+  newsroom.rel = 'stylesheet'; newsroom.href = new URL('newsroom.css?v=1', document.currentScript.src).href;
+  newsroom.setAttribute('data-newsroom',''); document.head.appendChild(newsroom);
+  var rail = document.querySelector('.article-toc');
+  var related = document.querySelector('.article-body .related');
+  if (rail && related) {
+    var railRelated = document.createElement('section');
+    railRelated.className = 'rail-related';
+    var railTitle = document.createElement('h2'); railTitle.textContent = en ? 'More analysis' : '함께 읽을 분석';
+    railRelated.appendChild(railTitle);
+    related.querySelectorAll('a').forEach(function(link){railRelated.appendChild(link.cloneNode(true));});
+    rail.appendChild(railRelated);
+  }
+  document.querySelectorAll('.article-body .tw').forEach(function(table){
+    table.setAttribute('role','region'); table.setAttribute('tabindex','0');
+    table.setAttribute('aria-label',en ? 'Comparison table. Scroll horizontally to view all columns.' : '비교표. 좌우로 스크롤해 전체 내용을 확인하세요.');
+    var hint = document.createElement('p'); hint.className = 'table-scroll-hint';
+    hint.textContent = en ? 'Scroll horizontally to view the full table.' : '표를 좌우로 밀어 전체 내용을 확인하세요.';
+    table.parentNode.insertBefore(hint,table);
+  });
 })();

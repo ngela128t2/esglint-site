@@ -1,0 +1,77 @@
+/* Korean newsroom typography: original layout, self-hosted OFL typeface. */
+@font-face{font-family:"Pretendard Variable";src:url("fonts/PretendardVariable.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{--news-font:"Pretendard Variable","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--ink:#171c1a;--sub:#616865;--line:#dce1de}
+body{font-family:var(--news-font);font-size:1rem;font-weight:400;letter-spacing:-.018em;color:var(--ink)}
+button,input,select{font-family:var(--news-font)}
+.wrap{max-width:1200px;padding-left:32px;padding-right:32px}
+html[lang=ko] header.site{background:#fff}
+html[lang=ko] header.site>.wrap{padding-top:23px;padding-bottom:22px}
+html[lang=ko] header.site .brand{font-size:29px;letter-spacing:-1px}
+html[lang=ko] header.site .brand small{font-family:var(--news-font);font-size:12px!important;font-weight:450;letter-spacing:0!important;margin-top:8px!important}
+html[lang=ko] nav.main{gap:25px}
+html[lang=ko] nav.main a{font-family:var(--news-font);font-size:14px;font-weight:550;letter-spacing:-.02em}
+html[lang=ko] nav.main .language-switch{font-size:12px;font-weight:400}
+html[lang=ko] .edition-line{font-size:12px;padding:10px 0;letter-spacing:0;color:#717874}
+html[lang=ko] .news-lead{grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:30px;padding-top:25px;padding-bottom:26px}
+html[lang=ko] .journal-home .lead-story h1{font-family:var(--news-font);font-size:2rem;line-height:1.35;font-weight:750;letter-spacing:-.045em;margin:12px 0 17px}
+html[lang=ko] .journal-kicker{font-family:var(--news-font);font-size:12px;font-weight:650;letter-spacing:.055em}
+html[lang=ko] .journal-kicker span{font-size:12px;letter-spacing:-.01em}
+.journal-home .standfirst{font-family:var(--news-font);font-size:1rem;line-height:1.7;color:#545e57;max-width:620px;margin-bottom:18px}
+.journal-home .reporting-box{background:#f7f8f7;border:0;border-top:1px solid #dce4df;padding:14px 0 0;margin:17px 0 18px}
+.journal-home .small-heading{font-size:13px;font-weight:650;margin-bottom:7px}
+.journal-home .reporting-box ul{font-size:14px;line-height:1.75;padding-left:17px;color:#56615a}
+.journal-home .story-bottom{font-size:12px;line-height:1.5;color:#7a817b}
+.journal-home .agenda{padding-left:27px;border-color:#d9dfda}
+.journal-home .agenda h2{font-size:15px;letter-spacing:-.02em;margin-bottom:19px}
+.journal-home .agenda h2 small{font-size:11px;letter-spacing:.035em}
+.journal-home .agenda .journal-kicker{margin-bottom:8px;font-size:11px}
+.journal-home .agenda h3{font-family:var(--news-font);font-size:21px;font-weight:650;line-height:1.38;letter-spacing:-.035em;margin-bottom:10px}
+.journal-home .agenda p:not(.journal-kicker){font-size:14px;line-height:1.65;margin:8px 0;color:#68706a}
+.journal-home .planned{font-size:12px;margin-top:12px;color:#848b85}
+.journal-home .desk-title h2{font-family:var(--news-font);font-size:18px;font-weight:700;letter-spacing:-.03em}
+.journal-home .desk-title>a,.desk-link{font-size:13px}
+.journal-home .desk-grid article{padding-left:25px;padding-right:25px}
+.journal-home .desk-grid article:first-child{padding-left:0}.journal-home .desk-grid article:last-child{padding-right:0}
+.journal-home .desk-grid h3{font-family:var(--news-font);font-size:22px;font-weight:650;line-height:1.4;letter-spacing:-.035em}
+.journal-home .desk-grid .journal-kicker{margin-bottom:12px}
+.journal-home .desk-grid p:not(.journal-kicker){font-size:14px;line-height:1.7;color:#657068;margin-bottom:14px}
+.journal-home .editor-note h2{font-family:var(--news-font);font-size:23px;font-weight:650;letter-spacing:-.035em}
+.journal-home .editor-note p:not(.journal-kicker){font-size:14px;line-height:1.75}.journal-home .editor-note a{font-size:13px}
+main.article-page:not(.archive)>.wrap{max-width:1130px}
+main.article-page{padding-top:27px}
+.article-page .article-breadcrumb{font-family:var(--news-font);font-size:13px;margin-bottom:25px;color:#767e78}
+.article-page .article-header{max-width:100%;padding-bottom:21px;border-bottom:1px solid #cfd7d1}
+html[lang=ko] .article-page .article-header h1{font-family:var(--news-font)!important;font-size:2.125rem!important;font-weight:700;line-height:1.35!important;letter-spacing:-.045em!important;max-width:950px;margin:13px 0 15px}
+.article-page .article-deck{font-family:var(--news-font);font-size:17px;line-height:1.65;letter-spacing:-.022em;color:#68736b;max-width:850px}
+.article-page .article-byline{font-family:var(--news-font);font-size:13px;margin-top:16px;color:#7c847e;letter-spacing:0}
+.article-page .article-grid{grid-template-columns:minmax(0,690px) minmax(210px,1fr);gap:48px;margin-top:27px;align-items:start}
+.article-page .article-body{grid-column:1;grid-row:1;max-width:690px;font-family:var(--news-font);font-weight:400;font-size:1rem;color:#262e29;word-break:normal;overflow-wrap:break-word}
+.article-page .article-body p{font-size:1rem;line-height:1.85;letter-spacing:-.022em;margin-bottom:20px}
+.article-page .article-body .article-intro{font-family:var(--news-font);font-size:1rem;line-height:1.85;color:#202b24;font-weight:450}
+.article-page .article-body h2{font-family:var(--news-font);font-size:1.3125rem;font-weight:650;letter-spacing:-.035em;line-height:1.5;margin-top:31px;margin-bottom:14px}
+.article-page .article-body ul{line-height:1.8}
+.article-page .article-takeaways{padding:15px 18px;background:#f7f9f7;border:1px solid #dfe6e0;margin-bottom:24px}
+.article-page .article-takeaways>p{font-size:13px!important;font-weight:650;line-height:1.5!important}
+.article-page .article-takeaways ul{font-size:14px;font-weight:450;line-height:1.8!important;padding-left:18px}
+.article-page .article-toc{grid-column:2;grid-row:1;position:sticky;top:24px;padding-left:24px;border-left:1px solid #d9e0db;border-bottom:0}
+.article-page .article-toc>p{font-family:var(--news-font);font-size:13px;font-weight:650;letter-spacing:0;margin:0 0 17px;color:#303f34}
+.article-page .article-toc>a{font-size:14px;line-height:1.65;margin:12px 0;letter-spacing:-.018em;color:#68766a}
+.rail-related{margin-top:27px;padding-top:22px;border-top:1px solid #dce3dd}
+.rail-related h2{font-family:var(--news-font);font-size:14px;font-weight:650;margin:0 0 17px;padding:0;border:0;letter-spacing:-.02em}
+.rail-related a{font-family:var(--news-font);font-size:16px!important;font-weight:600;line-height:1.5!important;color:#23372a!important;margin:0 0 18px!important;letter-spacing:-.03em}
+.article-page .article-sources p,.article-page .article-sources li{font-size:13px;line-height:1.7;letter-spacing:0}
+.article-page .article-body .article-sources h2,.article-page .article-body .related h2{font-size:18px}
+.article-page .related a{font-family:var(--news-font);font-size:16px;font-weight:600}
+.article-page .article-body table{font-family:var(--news-font);font-size:14px;line-height:1.7}
+.article-page .article-body caption{font-size:12px}
+.archive .archive-intro h1{font-family:var(--news-font);font-size:32px;font-weight:700;letter-spacing:-.045em;line-height:1.4}
+.archive .story h2{font-family:var(--news-font);font-size:23px;font-weight:650;letter-spacing:-.035em;line-height:1.4}
+.archive .story p{font-size:15px;line-height:1.7}
+.archive .filters button,.archive .search-field{font-family:var(--news-font);font-size:14px}
+footer.site p{font-family:var(--news-font);font-size:12px;line-height:1.75}
+html[lang=en] .article-page .article-body p{letter-spacing:0;line-height:1.8}
+@media(max-width:1000px){.article-page .article-grid{grid-template-columns:minmax(0,1fr) 225px;gap:30px}.article-page .article-toc{padding-left:21px}.journal-home .news-lead{gap:24px}html[lang=ko] nav.main{gap:20px}}
+@media(max-width:760px){.wrap{padding-left:20px;padding-right:20px}html[lang=ko] header.site>.wrap{padding-top:19px;padding-bottom:0;gap:15px}html[lang=ko] nav.main{gap:10px}html[lang=ko] nav.main a{font-size:13px}html[lang=ko] nav.main .language-switch{font-size:12px}html[lang=ko] .edition-line{font-size:11px;gap:12px}html[lang=ko] .news-lead{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:22px}.journal-home .lead-story h1,html[lang=ko] .journal-home .lead-story h1{font-size:1.6875rem;line-height:1.4;letter-spacing:-.04em}.journal-home .lead-story h1 br{display:none}.journal-home .standfirst{font-size:1rem;line-height:1.75}.journal-home .agenda{padding-left:0;padding-top:22px}.journal-home .agenda h3{font-size:21px}.journal-home .desk-grid article,.journal-home .desk-grid article:first-child,.journal-home .desk-grid article:last-child{padding:21px 0}.journal-home .desk-grid h3{font-size:22px}.journal-home .editor-note h2{font-size:22px}.article-page .article-breadcrumb{font-size:12px;margin-bottom:20px}html[lang=ko] .article-page .article-header h1{font-size:1.75rem!important;line-height:1.4!important;letter-spacing:-.04em!important}.article-page .article-deck{font-size:16px;line-height:1.65}.article-page .article-byline{font-size:12px}.article-page .article-grid{display:flex;flex-direction:column;gap:22px;margin-top:22px}.article-page .article-body{width:100%;max-width:none;order:1}.article-page .article-toc{position:static;width:100%;border:1px solid #e0e6e1;padding:16px 18px;background:#fafbfa;order:0}.article-page .article-toc>p{margin-bottom:9px;font-size:12px}.article-page .article-toc>a{font-size:13px;display:block;margin:7px 0;line-height:1.55}.article-page .rail-related{display:none}.article-page .article-body p{font-size:1rem;line-height:1.8;margin-bottom:18px;letter-spacing:-.015em}.article-page .article-body h2{font-size:1.25rem;margin-top:29px;margin-bottom:13px}.article-page .article-takeaways ul{font-size:14px}.article-page .article-takeaways{padding:14px 16px}.article-page .article-body table{font-size:13px}.archive .story h2{font-size:22px}.archive .story p{font-size:15px}}
+/* Navigation stays in one scrollable strip on narrow English screens. */
+.table-scroll-hint{display:none}
+@media(max-width:760px){html[lang=en] nav.main{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;max-width:100%;gap:6px}html[lang=en] nav.main a{flex-shrink:0;white-space:nowrap}html[lang=en] nav.main .language-switch{position:sticky;right:0;background:#fff;margin-left:auto;z-index:1}.article-page .table-scroll-hint{display:block;font-size:12px!important;color:#738178;line-height:1.5!important;margin:10px 0 5px!important}.article-page .tw:focus-visible{outline:2px solid #39664b;outline-offset:3px}}
