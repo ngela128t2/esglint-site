@@ -94,6 +94,11 @@ html[lang=en] .article-page .article-body p{letter-spacing:0;line-height:1.8}
 .analytics-notice a{font-size:.875rem}
 .analytics-notice button:focus-visible,.analytics-settings:focus-visible{outline:2px solid #244c35;outline-offset:3px}
 .analytics-settings{align-self:start}
+.reader-promise{font-size:1rem;line-height:1.65;color:#405d4b;border-bottom:1px solid #dce1de;padding:12px 0;margin:0}
+.article-page .article-body .insight-answer p.insight-text{font-size:1rem!important;font-weight:550;line-height:1.75!important;margin-bottom:0}
+.article-page .article-body .case-study{background:#f5f7f5;border-left:3px solid #799887;padding:16px 18px;margin:18px 0}
+.article-page .article-body .case-study .case-label{font-size:13px;font-weight:650;color:#48634f;margin-bottom:10px}
+.article-page .article-body .case-study>p:last-child{margin-bottom:0}
 @media(max-width:760px){.feature-illustration .editorial-image{aspect-ratio:1.8}.agenda-art{float:right;width:120px;margin:0 0 10px 14px}.journal-home .agenda article{display:flow-root}.archive-art{width:110px;margin-left:12px}.article-art .editorial-image{aspect-ratio:1.5}}
 
 html[lang=ko] header.site .brand{white-space:nowrap}
