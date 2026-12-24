@@ -68,7 +68,7 @@
   dense.rel = 'stylesheet'; dense.href = new URL('dense.css', document.currentScript.src).href;
   document.head.appendChild(dense);
   var newsroom = document.querySelector('link[data-newsroom]') || document.createElement('link');
-  newsroom.rel = 'stylesheet'; newsroom.href = new URL('newsroom.css?v=1', document.currentScript.src).href;
+  newsroom.rel = 'stylesheet'; newsroom.href = new URL('newsroom.css?v=2', document.currentScript.src).href;
   newsroom.setAttribute('data-newsroom',''); document.head.appendChild(newsroom);
   var rail = document.querySelector('.article-toc');
   var related = document.querySelector('.article-body .related');
@@ -87,4 +87,8 @@
     hint.textContent = en ? 'Scroll horizontally to view the full table.' : '표를 좌우로 밀어 전체 내용을 확인하세요.';
     table.parentNode.insertBefore(hint,table);
   });
+  var analytics = document.createElement('script');
+  analytics.src = new URL('analytics.js?v=1', document.currentScript.src).href;
+  analytics.defer = true;
+  document.body.appendChild(analytics);
 })();

@@ -77,6 +77,25 @@ html[lang=en] .article-page .article-body p{letter-spacing:0;line-height:1.8}
 @media(max-width:760px){html[lang=en] nav.main{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;max-width:100%;gap:6px}html[lang=en] nav.main a{flex-shrink:0;white-space:nowrap}html[lang=en] nav.main .language-switch{position:sticky;right:0;background:#fff;margin-left:auto;z-index:1}.article-page .table-scroll-hint{display:block;font-size:12px!important;color:#738178;line-height:1.5!important;margin:10px 0 5px!important}.article-page .tw:focus-visible{outline:2px solid #39664b;outline-offset:3px}}
 
 /* ===== ESGlint brand (header/footer) ===== */
+/* Editorial art is compact, responsive and explicitly labelled. */
+.editorial-figure{margin:14px 0 16px}
+.editorial-figure.feature-illustration{height:auto;min-height:0;padding:0;background:transparent;color:inherit;overflow:visible}
+.editorial-figure img{display:block;width:100%;height:auto;background:#f2f5f3}
+.editorial-figure figcaption{font-size:12px;line-height:1.5;color:#707b74;margin-top:5px}
+.feature-illustration .editorial-image{aspect-ratio:2.5;object-fit:cover;object-position:center 58%}
+.article-art .editorial-image{aspect-ratio:1.85;object-fit:cover}
+.agenda-art{display:block;margin-bottom:10px}
+.agenda-image{display:block;width:100%;height:auto;aspect-ratio:2.65;object-fit:cover}
+.archive-art{float:right;width:180px;margin:0 0 10px 18px}
+.archive-image{display:block;width:100%;height:auto;aspect-ratio:1.5;object-fit:cover}
+.analytics-notice{position:fixed;bottom:16px;left:16px;right:16px;max-width:700px;margin:auto;z-index:100;background:#fff;border:1px solid #a6b6ab;box-shadow:0 4px 25px #152f2426;padding:18px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.analytics-notice p{flex:1 0 100%;font-size:1rem;line-height:1.6;margin:0}
+.analytics-notice button,.analytics-settings{font-size:.875rem;cursor:pointer;padding:8px 12px;border:1px solid #839d8c;background:#fff;color:#244c35}
+.analytics-notice a{font-size:.875rem}
+.analytics-notice button:focus-visible,.analytics-settings:focus-visible{outline:2px solid #244c35;outline-offset:3px}
+.analytics-settings{align-self:start}
+@media(max-width:760px){.feature-illustration .editorial-image{aspect-ratio:1.8}.agenda-art{float:right;width:120px;margin:0 0 10px 14px}.journal-home .agenda article{display:flow-root}.archive-art{width:110px;margin-left:12px}.article-art .editorial-image{aspect-ratio:1.5}}
+
 html[lang=ko] header.site .brand{white-space:nowrap}
 html[lang=ko] header.site .brand .brand-ko{font-family:var(--news-font);font-weight:550;font-size:18px;letter-spacing:-.03em;color:#4b5a53;vertical-align:baseline}
 html[lang=ko] header.site .brand .brand-ko::before{content:" — ";color:#b7beb9;font-weight:400}
