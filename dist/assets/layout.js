@@ -29,12 +29,12 @@
   var foot = document.createElement('footer');
   foot.className = 'site';
   foot.innerHTML = '<div class="wrap">' +
-    '<div><p class="footer-brand">ESGlint</p><p class="footer-tag">공시 너머 · ESG로 읽는 기업과 경제</p><p>공시에서 기업의 선택을, 선택에서 경제의 변화를 읽습니다.</p><p>기준 제정 기관·정부·평가·인증기관이 운영하는 사이트가 아닙니다.</p><p class="footer-copyright">© 2026 ESGlint. All rights reserved.</p></div>' +
+    '<div><p class="footer-brand">ESGlint</p><p class="footer-tag">공시 너머 · ESG로 읽는 기업과 경제</p><p>공시에서 기업의 선택을, 선택에서 경제의 변화를 읽습니다.</p><p class="footer-copyright">© 2026 ESGlint. All rights reserved.</p></div>' +
     '<p>' +
     '<a href="' + root + 'pages/about.html">소개</a> · <a href="' + root + 'pages/guide.html">이용안내</a> · <a href="' + root + 'pages/privacy.html">개인정보처리방침</a> · <a href="' + root + 'pages/contact.html">문의</a></p>' +
     '</div>';
   document.body.appendChild(foot);
-  if (en) foot.innerHTML = '<div class="wrap"><div><p class="footer-brand">ESGlint</p><p class="footer-tag">Business &amp; economy through an ESG lens</p><p>Read corporate choices in disclosures. Understand the economic change behind them.</p><p>Independent of governments, standard setters, rating agencies and certification bodies.</p><p class="footer-copyright">© 2026 ESGlint. All rights reserved.</p></div><p><a href="' + root + 'pages/about.html">About</a> · <a href="' + root + 'pages/guide.html">Reader guide</a> · <a href="' + root + 'pages/privacy.html">Privacy</a> · <a href="' + root + 'pages/contact.html">Contact</a></p></div>';
+  if (en) foot.innerHTML = '<div class="wrap"><div><p class="footer-brand">ESGlint</p><p class="footer-tag">Business &amp; economy through an ESG lens</p><p>Read corporate choices in disclosures. Understand the economic change behind them.</p><p class="footer-copyright">© 2026 ESGlint. All rights reserved.</p></div><p><a href="' + root + 'pages/about.html">About</a> · <a href="' + root + 'pages/guide.html">Reader guide</a> · <a href="' + root + 'pages/privacy.html">Privacy</a> · <a href="' + root + 'pages/contact.html">Contact</a></p></div>';
   var routes = {home:'index.html', posts:'posts/index.html', trends:'trends.html', about:'pages/about.html', guide:'pages/guide.html', privacy:'pages/privacy.html', contact:'pages/contact.html'};
   ['follow-the-capital','emissions-and-output','supply-chain-data-cost'].forEach(function(slug){routes[slug]='posts/'+slug+'.html';});
   var other = root + (en ? '../' : 'en/') + (routes[page] || routes.home) + location.search + location.hash;
