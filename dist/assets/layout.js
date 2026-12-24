@@ -21,7 +21,7 @@
   }).join('');
   var head = document.createElement('div');
   head.innerHTML =
-    '<div class="draft-bar"><div class="wrap">' + (en ? 'Beyond Disclosure · Preparing for launch' : '공시 너머 · 창간 준비 중') + '</div></div>' +
+    '<div class="draft-bar"><div class="wrap">' + (en ? 'Beyond Disclosure · Independent ESG journal' : '공시 너머 · ESG 경영·공시·경제 저널') + '</div></div>' +
     '<header class="site"><div class="wrap"><a class="brand" href="' + root + 'index.html">' + brand + '<small style="font-size:14px;letter-spacing:.02em;margin-top:4px">' + (en ? 'Business & economy through an ESG lens' : '공시 너머 · ESG로 읽는 기업과 경제') + '</small></a>' +
     '<nav class="main" aria-label="' + (en ? 'Main navigation' : '주 메뉴') + '">' + nav + '</nav></div></header>';
   document.body.insertBefore(head, document.body.firstChild);
@@ -44,7 +44,7 @@
   head.querySelector('nav').appendChild(language);
   var alternate = document.createElement('link');
   alternate.rel = 'alternate'; alternate.hreflang = en ? 'ko' : 'en'; alternate.href = other;
-  document.head.appendChild(alternate);
+  if (!document.head.querySelector('link[rel="alternate"][hreflang]')) document.head.appendChild(alternate);
   if (!document.querySelector('link[href$="international.css"]')) {
     var international = document.createElement('link');
     international.rel = 'stylesheet'; international.href = new URL('international.css', document.currentScript.src).href;
@@ -63,4 +63,7 @@
   document.head.appendChild(journal);
   var articleStyle = document.querySelector('link[href$="article.css"]');
   if (articleStyle) document.head.appendChild(articleStyle);
+  var dense = document.createElement('link');
+  dense.rel = 'stylesheet'; dense.href = new URL('dense.css', document.currentScript.src).href;
+  document.head.appendChild(dense);
 })();

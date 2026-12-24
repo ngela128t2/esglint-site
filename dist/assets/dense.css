@@ -1,0 +1,39 @@
+/* Compact reading rhythm without reducing the body text below 16px. */
+.journal-home .news-lead{padding-top:20px;padding-bottom:21px;gap:25px}
+.journal-home .lead-story h1{font-size:38px;line-height:1.32;margin-top:10px;margin-bottom:14px}
+.journal-home .standfirst{font-size:15px;line-height:1.75;margin-bottom:13px}
+.journal-home .reporting-box{margin:14px 0;padding:11px 17px}
+.journal-home .reporting-box ul{line-height:1.8}
+.journal-home .story-bottom{margin-top:13px}
+.journal-home .agenda article{padding-bottom:18px}
+.journal-home .agenda article+article{padding-top:18px}
+.journal-home .agenda h3{font-size:20px;line-height:1.4}
+.journal-home .journal-desk{margin-top:19px}
+.journal-home .desk-grid{padding:19px 0 21px}
+.journal-home .desk-grid h3{font-size:22px;line-height:1.4;margin-bottom:10px}
+.journal-home .desk-grid p:not(.journal-kicker){line-height:1.75;margin-bottom:15px}
+.journal-home .editor-note{margin-top:25px;padding:24px 28px;gap:35px}
+main.article-page{padding-top:26px;padding-bottom:45px}
+.article-page .article-breadcrumb{margin-bottom:20px}
+.article-page .article-header{padding-bottom:19px}
+.article-page .article-header h1{font-size:35px!important;line-height:1.35!important;margin:10px 0 15px}
+.article-page .article-deck{font-size:17px;line-height:1.7;margin-bottom:14px}
+.article-page .article-byline{margin-top:15px}
+.article-page .article-grid{grid-template-columns:170px minmax(0,760px);gap:30px;margin-top:24px}
+.article-page .article-body{font-size:17px;line-height:1.8}
+.article-page .article-body p{line-height:1.8;margin-bottom:17px}
+.article-page .article-body .article-intro{font-size:17px;line-height:1.85}
+.article-page .article-body h2{margin:29px 0 14px;font-size:23px;line-height:1.4}
+.article-page .article-body ul{line-height:1.8}
+.article-page .article-body .tw{margin:18px 0}
+.article-page .article-body td,.article-page .article-body th{padding:9px 11px}
+.article-page .article-body .article-sources{margin-top:29px}
+.article-page .article-body .article-sources p{font-size:12px;line-height:1.7}
+.article-page .related a{padding:12px 0;margin:0;border-bottom:1px solid #e3e8e4}
+.article-page .article-toc a{margin:11px 0;line-height:1.55}
+.article-takeaways{background:#f3f6f4;border:1px solid #dce4de;padding:15px 19px;margin-bottom:23px}
+.article-takeaways>p{font-size:12px!important;font-weight:700;color:#325b43;margin-bottom:8px!important}
+.article-takeaways ul{margin:0;padding-left:19px;font-size:14px;line-height:1.8!important}
+.story{padding-top:24px;padding-bottom:24px}.story p{margin-top:10px;margin-bottom:13px}.story h2 a{text-decoration:none}.story h2 a:hover{text-decoration:underline}
+html[lang=en] .article-page .article-header h1{font-size:39px!important}
+@media(max-width:760px){.journal-home .lead-story h1{font-size:29px;line-height:1.4}.journal-home .standfirst{font-size:14px}.journal-home .desk-grid{padding:0}.journal-home .desk-grid article{padding:20px 0}.journal-home .editor-note{padding:21px;gap:19px}.article-page .article-header h1{font-size:28px!important}.article-page .article-grid{grid-template-columns:minmax(0,1fr);gap:18px}.article-page .article-body{font-size:16px}.article-page .article-body p{line-height:1.8;margin-bottom:15px}.article-page .article-body h2{font-size:21px;margin-top:26px}.article-page .article-toc{padding-bottom:13px}.article-page .article-toc a{display:inline-block;margin:4px 13px 4px 0;font-size:11px}.article-takeaways{padding:13px 16px}.article-takeaways ul{font-size:13px}html[lang=en] .article-page .article-header h1{font-size:31px!important}}
