@@ -74,7 +74,7 @@
   dense.rel = 'stylesheet'; dense.href = new URL('dense.css', document.currentScript.src).href;
   document.head.appendChild(dense);
   var newsroom = document.querySelector('link[data-newsroom]') || document.createElement('link');
-  newsroom.rel = 'stylesheet'; newsroom.href = new URL('newsroom.css?v=2', document.currentScript.src).href;
+  newsroom.rel = 'stylesheet'; newsroom.href = new URL('newsroom.css?v=3', document.currentScript.src).href;
   newsroom.setAttribute('data-newsroom',''); document.head.appendChild(newsroom);
   var rail = document.querySelector('.article-toc');
   var related = document.querySelector('.article-body .related');
@@ -85,6 +85,15 @@
     railRelated.appendChild(railTitle);
     related.querySelectorAll('a').forEach(function(link){railRelated.appendChild(link.cloneNode(true));});
     rail.appendChild(railRelated);
+  }
+  if (rail) {
+    var mobileToc = document.createElement('details');
+    mobileToc.className = 'mobile-toc';
+    var tocSummary = document.createElement('summary');
+    tocSummary.textContent = en ? 'In this article' : '이 글의 목차';
+    mobileToc.appendChild(tocSummary);
+    Array.from(rail.children).filter(function(node){return node.tagName === 'A';}).forEach(function(link){mobileToc.appendChild(link.cloneNode(true));});
+    rail.parentNode.insertBefore(mobileToc, rail);
   }
   document.querySelectorAll('.article-body .tw').forEach(function(table){
     table.setAttribute('role','region'); table.setAttribute('tabindex','0');

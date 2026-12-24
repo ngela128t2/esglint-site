@@ -1,8 +1,8 @@
 # ESGlint current photography
 
-The site now uses real photographs: `energy-transition-photo.webp`, `disclosure-photo.webp` and `global-supply-photo.webp`. Verified source pages, author credits, capture dates and licences are recorded in `photo-credits.json` and shown on `/pages/photo-credits` (English: `/en/pages/photo-credits`).
+The site now uses real photographs: `energy-transition-photo.webp`, `microsoft-photo.webp` and `global-supply-photo.webp`. Verified source pages, author credits, capture dates and licences are recorded in `photo-credits.json` and shown on `/pages/photo-credits` (English: `/en/pages/photo-credits`). The Microsoft photograph depicts Building 92 at the Redmond headquarters in 2016, not a datacenter or an emissions measurement site.
 
-All three files are resized and cropped to 1200×800 WebP for the site. The Hazelwood adaptation remains under CC BY-SA 4.0; preserve its attribution and licence link on reuse. Power County and PortMiami are marked as public-domain U.S. government works by Wikimedia Commons. The historical Hazelwood photo shows a unit restarting after maintenance, not normal operating emissions. Photographs are contextual and do not depict the fictional companies in our examples.
+All three current files are resized and cropped to 1200×800 WebP. The Microsoft adaptation remains under CC BY-SA 4.0; preserve attribution and the licence link on reuse. Power County and PortMiami are marked as public-domain U.S. government works by Wikimedia Commons. These contextual photographs do not establish company-wide emissions or financial outcomes. Earlier Hazelwood and illustration assets are retained as source history and are no longer referenced by pages.
 
 Normal builds copy the current source with `scripts/prepare-static.mjs`. If historical illustration/rewrite migration scripts are used, run `scripts/use-editorial-photos.mjs` afterward to restore current photos and captions.
 

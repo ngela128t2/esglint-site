@@ -12,16 +12,17 @@
     "descriptionEn": "Power County wind farm, Idaho, United States, 2012"
   },
   {
-    "asset": "disclosure-photo.webp",
-    "originalAsset": "disclosure.webp",
-    "author": "Mriya",
-    "source": "https://commons.wikimedia.org/wiki/File:Hazelwood_Power_Station_Pollution.jpg",
-    "download": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Hazelwood_Power_Station_Pollution.jpg",
+    "asset": "microsoft-photo.webp",
+    "originalAsset": "disclosure-photo.webp",
+    "legacyAssets": ["disclosure.webp"],
+    "author": "Coolcaesar",
+    "source": "https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/3/30/Building92microsoft.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "date": "2016-11-21",
-    "descriptionKo": "호주 헤이즐우드 발전소, 2016년 보수 후 3호기 재가동 당시",
-    "descriptionEn": "Hazelwood Power Station, Australia, during the restart of Unit 3 after maintenance in 2016"
+    "date": "2016-05-30",
+    "descriptionKo": "미국 워싱턴주 레드먼드 마이크로소프트 본사 92동, 2016년",
+    "descriptionEn": "Building 92 at Microsoft headquarters, Redmond, Washington, United States, 2016"
   },
   {
     "asset": "global-supply-photo.webp",
