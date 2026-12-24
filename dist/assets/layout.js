@@ -153,7 +153,7 @@
   publication.rel = 'stylesheet'; publication.href = new URL('publication.css?v=1', document.currentScript.src).href;
   publication.setAttribute('data-publication',''); document.head.appendChild(publication);
   var analytics = document.createElement('script');
-  analytics.src = new URL('analytics.js?v=1', document.currentScript.src).href;
+  analytics.src = new URL('analytics.js?v=2', document.currentScript.src).href;
   analytics.defer = true;
   document.body.appendChild(analytics);
 })();

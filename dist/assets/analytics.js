@@ -2,7 +2,7 @@
    No analytics requests are sent while this value is empty or before consent. */
 (function () {
   'use strict';
-  var measurementId = '';
+  var measurementId = 'G-E4VTPF6EQ2';
   if (!/^G-[A-Z0-9]+$/.test(measurementId)) return;
   var en = document.documentElement.lang === 'en';
   var key = 'esglint-analytics-consent';
