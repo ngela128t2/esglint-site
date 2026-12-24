@@ -1,0 +1,94 @@
+/* Publication front page: hierarchy, reporting agendas, and editorial context. */
+:root{--ink:#182426;--sub:#626c70;--line:#d6dbdc;--acc:#245849;--bg:#fff}
+body{background:#fff;color:var(--ink);font-family:"Malgun Gothic","Apple SD Gothic Neo",Arial,sans-serif}
+.wrap{max-width:1260px;padding-left:38px;padding-right:38px}
+.draft-bar{background:#fff;color:#6b7375;font-size:10px;letter-spacing:.08em;border-bottom:1px solid #e5e8e8}
+.draft-bar .wrap{padding-top:7px;padding-bottom:7px}
+header.site{background:white;border:0}
+header.site>.wrap{display:flex;flex-direction:column;align-items:center;gap:24px;padding-top:27px;padding-bottom:0}
+.brand{font-family:"Batang","AppleMyungjo",Georgia,serif;font-weight:700;letter-spacing:-2px;font-size:49px;padding:0;text-align:center;line-height:1.2}
+.brand:before{display:none}
+.brand small{font-size:12px!important;letter-spacing:.12em!important;margin-top:10px!important;color:#697174}
+nav.main{width:100%;justify-content:center;gap:0;border-top:2px solid #213a35;border-bottom:1px solid #abb5b2;font-size:13px;padding:0;align-items:stretch}
+nav.main a{padding:12px 28px!important;color:#35433f;position:relative}
+nav.main a:hover{background:#f4f6f5;color:#132e25}
+nav.main a[aria-current=page]{border:0;font-weight:700}
+nav.main a[aria-current=page]:after{content:"";height:2px;bottom:-1px;left:28px;right:28px;background:#245849;position:absolute}
+nav.main .language-switch{border:0;border-left:1px solid #dde2df;margin-left:auto;font-size:12px;align-self:center;padding:3px 18px!important}
+main{padding-top:37px}
+.journal-home{padding-top:0;padding-bottom:65px}
+/* Korean edition uses the compact horizontal masthead selected by the owner. */
+html[lang=ko] .draft-bar{display:none}
+html[lang=ko] header.site{border-bottom:1px solid #d8dfdc;background:#fcfdfb}
+html[lang=ko] header.site>.wrap{flex-direction:row;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:25px;gap:25px}
+html[lang=ko] header.site .brand{font-family:Georgia,"Times New Roman",serif;font-size:31px;font-weight:700;letter-spacing:-1px;line-height:1.1;text-align:left;padding-left:25px;flex-shrink:0}
+html[lang=ko] header.site .brand:before{display:block;top:3px;height:27px;width:9px;box-shadow:4px -4px 0 -1px #b49b6d}
+html[lang=ko] header.site .brand small{font-family:"Malgun Gothic",sans-serif;font-size:11px!important;font-weight:400;letter-spacing:.015em!important;margin-top:10px!important;color:#64716a}
+html[lang=ko] nav.main{width:auto;border:0;justify-content:flex-end;gap:23px;align-items:center;flex-wrap:wrap}
+html[lang=ko] nav.main a{padding:8px 0!important;font-size:12px;font-weight:400;white-space:nowrap}
+html[lang=ko] nav.main a[aria-current=page]:after{left:0;right:0;height:1px;background:#aa946c;bottom:0}
+html[lang=ko] nav.main .language-switch{margin-left:0;padding:3px 0 3px 20px!important;border-left:1px solid #dce1de;font-size:11px}
+html[lang=ko] .edition-line{padding:9px 0;font-size:10px}
+html[lang=ko] .news-lead{padding-top:26px;padding-bottom:27px;gap:30px}
+html[lang=ko] .journal-kicker{margin-bottom:15px}
+html[lang=ko] .lead-story h1{margin-top:12px;margin-bottom:17px}
+html[lang=ko] .standfirst{margin-bottom:18px}
+html[lang=ko] .reporting-box{margin:18px 0;padding-top:13px;padding-bottom:13px}
+html[lang=ko] .story-bottom{margin-top:18px}
+html[lang=ko] .journal-desk{margin-top:23px}
+@media(max-width:1000px){html[lang=ko] nav.main{gap:18px}html[lang=ko] header.site .brand{font-size:27px}}
+@media(max-width:760px){html[lang=ko] header.site>.wrap{flex-wrap:wrap;padding-top:22px;padding-bottom:0;gap:18px}html[lang=ko] header.site .brand{font-size:28px}html[lang=ko] nav.main{width:100%;justify-content:space-between;gap:12px;border-top:1px solid #e1e6e2;padding:5px 0}html[lang=ko] nav.main a{font-size:12px;padding:8px 0!important}html[lang=ko] nav.main .language-switch{font-size:10px;padding-left:12px!important}html[lang=ko] .news-lead{padding-top:22px;gap:23px}}
+main.journal-home:not(.archive)>.wrap{max-width:1260px}
+.journal-home .lead-story h1{font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:43px;line-height:1.4;font-weight:800;letter-spacing:-2.2px}
+.edition-line{display:flex;justify-content:space-between;gap:20px;font-size:10px;letter-spacing:.05em;color:#66716d;padding:13px 0;border-bottom:1px solid #e2e6e4}
+.news-lead{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:36px;padding:33px 0 36px;border-bottom:2px solid #243c35}
+.journal-kicker{color:#285a47;font-size:11px;letter-spacing:.1em;font-weight:700;margin:0 0 20px;line-height:1.5}
+.journal-kicker span{color:#78817d;font-size:11px;font-weight:400;letter-spacing:0;margin-left:14px}
+.lead-story{padding-right:20px}
+.lead-story h1{font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-weight:800;font-size:43px;letter-spacing:-2.2px;line-height:1.4;margin:19px 0 22px}
+.lead-story a,.agenda h3 a,.desk-grid h3 a{text-decoration:none;color:inherit}
+.lead-story h1 a:hover,.agenda h3 a:hover,.desk-grid h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.standfirst{font-size:16px;line-height:1.9;color:#5d6863;max-width:670px;margin-bottom:25px}
+.reporting-box{background:#f5f7f6;border-left:2px solid #6f8c7d;padding:16px 20px;margin:25px 0}
+.small-heading{font-size:11px;letter-spacing:.05em;font-weight:700;color:#4e6458;margin:0 0 10px}
+.reporting-box ul{margin:0;padding-left:17px;font-size:13px;line-height:2;color:#52605a}
+.story-bottom{display:flex;justify-content:space-between;gap:16px;font-size:11px;color:#7b8580;line-height:1.8;margin-top:25px}
+.story-bottom a{color:#335f4c;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+.agenda{border-left:1px solid var(--line);padding-left:30px}
+.agenda h2{border:0;padding:0;margin:0 0 23px;font-size:16px;font-weight:700;letter-spacing:-.5px}
+.agenda h2 small{font-family:Arial,sans-serif;font-size:9px;font-weight:400;color:#849089;letter-spacing:.08em;display:block;margin-top:6px}
+.agenda article{padding:0 0 25px}
+.agenda article+article{border-top:1px solid var(--line);padding-top:22px;padding-bottom:0}
+.agenda .journal-kicker{font-size:10px;margin-bottom:10px}
+.agenda h3{font-size:21px;font-weight:700;line-height:1.5;letter-spacing:-.9px;margin:0 0 10px}
+.agenda p:not(.journal-kicker){font-size:13px;line-height:1.85;color:#6c7670;margin:9px 0}
+.planned{font-size:10px;color:#7e8981;display:block;margin-top:12px}
+.journal-desk{margin-top:29px}
+.desk-title{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid #a3b0a9;padding-bottom:12px}
+.desk-title h2{border:0;margin:0;padding:0;font-size:18px;letter-spacing:-.5px;font-weight:700}
+.desk-title>a{font-size:11px;color:#64766b;text-decoration:none}
+.desk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:24px 0 28px;border-bottom:1px solid var(--line)}
+.desk-grid article{padding:0 27px;border-right:1px solid var(--line)}
+.desk-grid article:first-child{padding-left:0}.desk-grid article:last-child{border:0;padding-right:0}
+.desk-grid .journal-kicker{font-size:10px;margin-bottom:17px}
+.desk-grid h3{font-size:23px;line-height:1.5;letter-spacing:-1px;margin:0 0 13px;font-weight:700}
+.desk-grid p:not(.journal-kicker){font-size:13px;color:#64716a;line-height:1.9;margin-bottom:20px}
+.desk-link{font-size:11px;color:#37644f;text-underline-offset:4px}
+.editor-note{display:grid;grid-template-columns:1fr 1.7fr;gap:55px;background:#f4f6f5;border-top:1px solid #c9d2cd;padding:30px;margin-top:35px}
+.editor-note .journal-kicker{font-size:10px;margin-bottom:13px;color:#63796b}
+.editor-note h2{font-size:24px;line-height:1.5;font-weight:700;border:0;margin:0;padding:0;letter-spacing:-.8px}
+.editor-note p:not(.journal-kicker){font-size:13px;line-height:1.95;color:#5c6a62;margin:0 0 12px}
+.editor-note a{font-size:11px;color:#345a45;text-underline-offset:4px}
+footer.site{background:white;border-top:2px solid #243b32;padding-top:27px;padding-bottom:34px}
+footer.site .footer-brand{font-size:24px;font-weight:700;margin-bottom:8px}
+.archive-intro h1,main:not(.journal-home) h1{font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-weight:700;font-size:36px;letter-spacing:-1.6px}
+.story h2{font-family:"Malgun Gothic",sans-serif;font-weight:700;font-size:26px}
+.filters button{font-size:13px}
+html[lang=en] .brand{font-family:Georgia,serif;font-size:43px;letter-spacing:-1px}
+html[lang=en] .brand small{font-size:11px!important;letter-spacing:.06em!important}
+html[lang=en] .lead-story h1{font-family:Georgia,serif;font-size:43px;font-weight:700;letter-spacing:-1.4px;line-height:1.2}
+@media(max-width:900px){.journal-home .lead-story h1{font-size:34px}}
+@media(max-width:760px){.journal-home .lead-story h1{font-size:31px;letter-spacing:-1.6px;line-height:1.45}html[lang=en] .journal-home .lead-story h1{font-size:35px}}
+html[lang=en] .agenda h3,html[lang=en] .desk-grid h3{font-family:Georgia,serif;font-size:23px;letter-spacing:-.4px;line-height:1.3}
+@media(max-width:900px){.wrap{padding-left:27px;padding-right:27px}.news-lead{gap:25px}.lead-story{padding-right:0}.lead-story h1{font-size:34px}.agenda{padding-left:23px}.agenda h3{font-size:19px}.standfirst{font-size:15px}.story-bottom{flex-direction:column;gap:6px}.desk-grid h3{font-size:21px}.desk-grid article{padding:0 20px}.journal-kicker span{display:block;margin:6px 0 0}html[lang=en] .lead-story h1{font-size:37px}}
+@media(max-width:760px){.wrap{padding-left:22px;padding-right:22px}.draft-bar{font-size:9px}.brand{font-size:39px}.brand small{font-size:11px!important}header.site>.wrap{padding-top:23px;gap:22px}nav.main{justify-content:flex-start;gap:0;font-size:12px;flex-wrap:wrap}nav.main a{padding:11px 12px!important}nav.main a[aria-current=page]:after{left:12px;right:12px}nav.main .language-switch{font-size:11px;padding:3px 11px!important}.edition-line{font-size:9px;gap:12px;line-height:1.7}.edition-line span:last-child{text-align:right;max-width:145px}.news-lead{grid-template-columns:1fr;gap:28px;padding-top:26px;padding-bottom:28px}.journal-kicker{font-size:10px}.journal-kicker span{display:inline-block;margin:0 0 0 12px}.lead-story h1{font-size:31px;letter-spacing:-1.6px;line-height:1.45}.standfirst{font-size:14px;line-height:1.9}.reporting-box{padding:15px;margin:20px 0}.reporting-box ul{font-size:12px;line-height:1.95}.story-bottom{font-size:10px;flex-direction:column}.agenda{padding:24px 0 0;border-left:0;border-top:1px solid var(--line)}.agenda h2{font-size:15px;display:flex;align-items:center;gap:15px;margin-bottom:21px}.agenda h2 small{margin:0;font-size:9px}.agenda article{padding-bottom:20px}.agenda h3{font-size:21px}.agenda article+article{padding-top:20px}.agenda .planned{margin-top:9px}.desk-title h2{font-size:17px}.desk-grid{grid-template-columns:1fr;padding:0}.desk-grid article,.desk-grid article:first-child,.desk-grid article:last-child{padding:24px 0;border-right:0;border-bottom:1px solid var(--line)}.desk-grid article:last-child{border-bottom:0}.desk-grid h3{font-size:23px}.desk-grid h3 br{display:none}.desk-grid p:not(.journal-kicker){margin-bottom:14px}.editor-note{grid-template-columns:1fr;gap:20px;padding:23px;margin-top:27px}.editor-note h2{font-size:23px}.journal-home{padding-bottom:40px}html[lang=en] .brand{font-size:33px}html[lang=en] .brand small{font-size:10px!important}html[lang=en] .lead-story h1{font-size:35px}html[lang=en] nav.main{font-size:12px;gap:0}html[lang=en] nav.main a{padding:11px 10px!important}html[lang=en] nav.main .language-switch{margin-left:auto}html[lang=en] .agenda h3,html[lang=en] .desk-grid h3{font-size:23px}}

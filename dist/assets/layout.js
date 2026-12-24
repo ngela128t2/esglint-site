@@ -1,0 +1,66 @@
+/* 로컬 초안용 머리말·꼬리말. 실제 사이트에서는 테마가 이 자리를 맡는다.
+ * 페이지는 <body data-root="../" data-page="calc-bill"> 처럼 루트 경로와 자기 이름을 적는다. */
+(function () {
+  'use strict';
+  var root = document.body.getAttribute('data-root') || '';
+  var page = document.body.getAttribute('data-page') || '';
+  var en = document.documentElement.lang === 'en';
+  var names = en ? {home:'Home', management:'Business', disclosure:'Disclosure', economy:'Economy', about:'About'} : {home:'홈', management:'경영', disclosure:'공시', economy:'경제', about:'매체 소개'};
+  var brand = 'Beyond Disclosure';
+  var links = [
+    ['home', 'index.html', '홈'],
+    ['management', 'posts/index.html?category=management', '경영'],
+    ['disclosure', 'posts/index.html?category=disclosure', '공시'],
+    ['economy', 'posts/index.html?category=economy', '경제'],
+    ['about', 'pages/about.html', '매체 소개']
+  ];
+  var nav = links.map(function (l) {
+    var topics = {'follow-the-capital':'management','emissions-and-output':'disclosure','supply-chain-data-cost':'economy'};
+    var selected = page === 'posts' ? new URLSearchParams(location.search).get('category') : (topics[page] || page);
+    return '<a href="' + root + l[1] + '"' + (l[0] === selected ? ' aria-current="page"' : '') + '>' + names[l[0]] + '</a>';
+  }).join('');
+  var head = document.createElement('div');
+  head.innerHTML =
+    '<div class="draft-bar"><div class="wrap">' + (en ? 'Beyond Disclosure · Preparing for launch' : '공시 너머 · 창간 준비 중') + '</div></div>' +
+    '<header class="site"><div class="wrap"><a class="brand" href="' + root + 'index.html">' + brand + '<small style="font-size:14px;letter-spacing:.02em;margin-top:4px">' + (en ? 'Business & economy through an ESG lens' : '공시 너머 · ESG로 읽는 기업과 경제') + '</small></a>' +
+    '<nav class="main" aria-label="' + (en ? 'Main navigation' : '주 메뉴') + '">' + nav + '</nav></div></header>';
+  document.body.insertBefore(head, document.body.firstChild);
+  var foot = document.createElement('footer');
+  foot.className = 'site';
+  foot.innerHTML = '<div class="wrap">' +
+    '<div><p class="footer-brand">공시 너머</p><p>ESG로 읽는 기업과 경제</p><p>공시에서 기업의 선택을, 선택에서 경제의 변화를 읽습니다.</p><p>기준 제정 기관·정부·평가·인증기관이 운영하는 사이트가 아닙니다.</p></div>' +
+    '<p>' +
+    '<a href="' + root + 'pages/about.html">소개</a> · <a href="' + root + 'pages/guide.html">이용안내</a> · <a href="' + root + 'pages/privacy.html">개인정보처리방침</a> · <a href="' + root + 'pages/contact.html">문의</a></p>' +
+    '</div>';
+  document.body.appendChild(foot);
+  if (en) foot.innerHTML = '<div class="wrap"><div><p class="footer-brand">Beyond Disclosure</p><p>Read corporate choices in disclosures. Understand the economic change behind them.</p><p>Independent of governments, standard setters, rating agencies and certification bodies.</p></div><p><a href="' + root + 'pages/about.html">About</a> · <a href="' + root + 'pages/guide.html">Reader guide</a> · <a href="' + root + 'pages/privacy.html">Privacy</a> · <a href="' + root + 'pages/contact.html">Contact</a></p></div>';
+  var routes = {home:'index.html', posts:'posts/index.html', about:'pages/about.html', guide:'pages/guide.html', privacy:'pages/privacy.html', contact:'pages/contact.html'};
+  ['follow-the-capital','emissions-and-output','supply-chain-data-cost'].forEach(function(slug){routes[slug]='posts/'+slug+'.html';});
+  var other = root + (en ? '../' : 'en/') + (routes[page] || routes.home) + location.search + location.hash;
+  var language = document.createElement('a');
+  language.href = other; language.hreflang = en ? 'ko' : 'en'; language.lang = en ? 'ko' : 'en';
+  language.className = 'language-switch'; language.textContent = en ? '한국어' : 'English';
+  language.setAttribute('aria-label', en ? 'Read this page in Korean' : '이 페이지 영어로 읽기');
+  head.querySelector('nav').appendChild(language);
+  var alternate = document.createElement('link');
+  alternate.rel = 'alternate'; alternate.hreflang = en ? 'ko' : 'en'; alternate.href = other;
+  document.head.appendChild(alternate);
+  if (!document.querySelector('link[href$="international.css"]')) {
+    var international = document.createElement('link');
+    international.rel = 'stylesheet'; international.href = new URL('international.css', document.currentScript.src).href;
+    document.head.appendChild(international);
+  }
+  if (!document.querySelector('link[href$="editorial.css"]')) {
+    var css = document.createElement('link');
+    css.rel = 'stylesheet'; css.href = new URL('editorial.css', document.currentScript.src).href;
+    document.head.appendChild(css);
+  }
+  var premium = document.createElement('link');
+  premium.rel = 'stylesheet'; premium.href = new URL('premium.css', document.currentScript.src).href;
+  document.head.appendChild(premium);
+  var journal = document.createElement('link');
+  journal.rel = 'stylesheet'; journal.href = new URL('journal.css', document.currentScript.src).href;
+  document.head.appendChild(journal);
+  var articleStyle = document.querySelector('link[href$="article.css"]');
+  if (articleStyle) document.head.appendChild(articleStyle);
+})();
