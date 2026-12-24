@@ -35,7 +35,13 @@
     '</div>';
   document.body.appendChild(foot);
   if (en) foot.innerHTML = '<div class="wrap"><div><p class="footer-brand">ESGlint</p><p class="footer-tag">Business &amp; economy through an ESG lens</p><p>Read corporate choices in disclosures. Understand the economic change behind them.</p><p class="footer-copyright">© 2026 ESGlint. All rights reserved.</p></div><p><a href="' + root + 'pages/about.html">About</a> · <a href="' + root + 'pages/guide.html">Reader guide</a> · <a href="' + root + 'pages/privacy.html">Privacy</a> · <a href="' + root + 'pages/contact.html">Contact</a></p></div>';
-  var routes = {home:'index.html', posts:'posts/index.html', trends:'trends.html', about:'pages/about.html', guide:'pages/guide.html', privacy:'pages/privacy.html', contact:'pages/contact.html'};
+  var credits = document.createElement('a');
+  credits.href = root + 'pages/photo-credits.html';
+  credits.textContent = en ? 'Photo credits' : '사진 출처';
+  var footerLinks = foot.querySelector('.wrap > p');
+  footerLinks.appendChild(document.createTextNode(' · '));
+  footerLinks.appendChild(credits);
+  var routes = {home:'index.html', posts:'posts/index.html', trends:'trends.html', about:'pages/about.html', guide:'pages/guide.html', privacy:'pages/privacy.html', contact:'pages/contact.html', 'photo-credits':'pages/photo-credits.html'};
   ['follow-the-capital','emissions-and-output','supply-chain-data-cost'].forEach(function(slug){routes[slug]='posts/'+slug+'.html';});
   var other = root + (en ? '../' : 'en/') + (routes[page] || routes.home) + location.search + location.hash;
   var language = document.createElement('a');

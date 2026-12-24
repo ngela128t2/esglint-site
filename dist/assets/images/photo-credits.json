@@ -1,0 +1,38 @@
+[
+  {
+    "asset": "energy-transition-photo.webp",
+    "originalAsset": "energy-transition.webp",
+    "author": "ENERGY.GOV / U.S. Department of Energy",
+    "source": "https://commons.wikimedia.org/wiki/File:Power_County_Wind_Farm_002.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/5/54/Power_County_Wind_Farm_002.jpg",
+    "license": "Public domain (U.S. Government work)",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-DOE",
+    "date": "2012-03-07",
+    "descriptionKo": "미국 아이다호주 Power County 풍력발전단지, 2012년",
+    "descriptionEn": "Power County wind farm, Idaho, United States, 2012"
+  },
+  {
+    "asset": "disclosure-photo.webp",
+    "originalAsset": "disclosure.webp",
+    "author": "Mriya",
+    "source": "https://commons.wikimedia.org/wiki/File:Hazelwood_Power_Station_Pollution.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Hazelwood_Power_Station_Pollution.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "date": "2016-11-21",
+    "descriptionKo": "호주 헤이즐우드 발전소, 2016년 보수 후 3호기 재가동 당시",
+    "descriptionEn": "Hazelwood Power Station, Australia, during the restart of Unit 3 after maintenance in 2016"
+  },
+  {
+    "asset": "global-supply-photo.webp",
+    "originalAsset": "global-supply.webp",
+    "author": "James R. Tourtellotte / U.S. Customs and Border Protection",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Port_of_Miami_Container_Port.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/5/52/Aerial_photograph_of_the_Port_of_Miami_Container_Port.jpg",
+    "license": "Public domain (U.S. Government work)",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-DHS",
+    "date": null,
+    "descriptionKo": "미국 플로리다주 마이애미 컨테이너항, 촬영일 미상",
+    "descriptionEn": "Container port, Miami, Florida, United States; capture date unknown"
+  }
+]

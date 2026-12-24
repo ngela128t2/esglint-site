@@ -1,4 +1,12 @@
-# ESGlint editorial illustrations
+# ESGlint current photography
+
+The site now uses real photographs: `energy-transition-photo.webp`, `disclosure-photo.webp` and `global-supply-photo.webp`. Verified source pages, author credits, capture dates and licences are recorded in `photo-credits.json` and shown on `/pages/photo-credits` (English: `/en/pages/photo-credits`).
+
+All three files are resized and cropped to 1200×800 WebP for the site. The Hazelwood adaptation remains under CC BY-SA 4.0; preserve its attribution and licence link on reuse. Power County and PortMiami are marked as public-domain U.S. government works by Wikimedia Commons. The historical Hazelwood photo shows a unit restarting after maintenance, not normal operating emissions. Photographs are contextual and do not depict the fictional companies in our examples.
+
+Normal builds copy the current source with `scripts/prepare-static.mjs`. If historical illustration/rewrite migration scripts are used, run `scripts/use-editorial-photos.mjs` afterward to restore current photos and captions.
+
+## Earlier illustration assets (superseded; retained as source history)
 
 Created with the built-in image_gen tool on 2026-12-25. These are conceptual AI-generated editorial illustrations, not photographs of real facilities or documentary evidence. Captions identify them accordingly. WebP files are project-local copies, compressed from the generated originals.
 
