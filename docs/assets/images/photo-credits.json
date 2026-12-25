@@ -244,5 +244,27 @@
   "descriptionKo": "보라색 꽃(부들레아)에 앉은 호박벌, 일본 하코네",
   "descriptionEn": "Bumblebee on Buddleia japonica flowers, Hakone, Japan",
   "usedOn": "kids/why-many-living-things"
+ },
+ {
+  "asset": "issa-assurance-photo.webp",
+  "author": "Auckland Museum",
+  "source": "https://commons.wikimedia.org/wiki/File:Balance,_letter_(51360064428).jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "date": "2020-05-14",
+  "descriptionKo": "놋쇠로 된 옛 편지 저울, 오클랜드 박물관 소장(재기·확인 상징)",
+  "descriptionEn": "A brass antique letter balance, Auckland Museum collection (symbolising weighing and verifying)",
+  "usedOn": "posts/issa-assurance"
+ },
+ {
+  "asset": "carbon-footprint.webp",
+  "author": "M.O. Stevens",
+  "source": "https://commons.wikimedia.org/wiki/File:Footprints_in_sand_-_Sunset_Beach,_California.JPG",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "date": "2015-07-01",
+  "descriptionKo": "모래밭에 남은 발자국, 미국 선셋비치(탄소발자국 상징)",
+  "descriptionEn": "Footprints in sand, Sunset Beach, California (symbolising a carbon footprint)",
+  "usedOn": "kids/carbon-footprint"
  }
 ]
