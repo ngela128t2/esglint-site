@@ -10,9 +10,9 @@
   var en = lang === 'en', zh = lang === 'zh';
 
   var NAMES = {
-    ko: {home:'홈', management:'경영', disclosure:'공시', economy:'경제', trends:'세계 동향', about:'매체 소개'},
-    en: {home:'Home', management:'Business', disclosure:'Disclosure', economy:'Economy', trends:'Global ESG', about:'About'},
-    zh: {home:'首页', management:'经营', disclosure:'信息披露', economy:'经济', trends:'全球动态', about:'关于'}
+    ko: {home:'홈', management:'경영', disclosure:'공시', economy:'경제', trends:'세계 동향', about:'매체 소개', kids:'어린이'},
+    en: {home:'Home', management:'Business', disclosure:'Disclosure', economy:'Economy', trends:'Global ESG', about:'About', kids:'Kids'},
+    zh: {home:'首页', management:'经营', disclosure:'信息披露', economy:'经济', trends:'全球动态', about:'关于', kids:'少儿'}
   };
   var BRAND = {
     ko: 'ESGlint<span class="brand-ko">공시 너머</span>',
@@ -30,7 +30,8 @@
     ['disclosure', 'posts/index.html?category=disclosure'],
     ['economy', 'posts/index.html?category=economy'],
     ['trends', 'trends.html'],
-    ['about', 'pages/about.html']
+    ['about', 'pages/about.html'],
+    ['kids', 'kids/index.html']
   ];
   var topics = {'follow-the-capital':'management','emissions-and-output':'disclosure','supply-chain-data-cost':'economy'};
   var selected = page === 'posts' ? new URLSearchParams(location.search).get('category') : (topics[page] || page);
