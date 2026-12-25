@@ -1,5 +1,26 @@
 [
   {
+    "asset": "renewable-energy.webp",
+    "author": "Patrickroque01",
+    "source": "https://commons.wikimedia.org/wiki/File:Burgos_Wind_Farm,_EDC_Solar_Farm_(Burgos,_Ilocos_Norte;_11-17-2022).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2022-11-17",
+    "descriptionKo": "필리핀 일로코스노르테 부르고스 풍력발전단지와 EDC 태양광발전소, 2022년",
+    "descriptionEn": "Burgos Wind Farm and EDC Solar Farm, Ilocos Norte, Philippines, 2022",
+    "usedOn": "kids/where-electricity-comes-from"
+  },
+  {
+    "asset": "resin-code.webp",
+    "author": "Iketsi",
+    "source": "https://commons.wikimedia.org/wiki/File:2_(HDPE)_resin_identification_code_and_screw_on_a_playground.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionKo": "플라스틱에 찍힌 분리배출 표시(재질 번호 2, HDPE)",
+    "descriptionEn": "Resin identification code (2, HDPE) on plastic",
+    "usedOn": "kids/plastic-triangle"
+  },
+  {
     "asset": "energy-transition-photo.webp",
     "originalAsset": "energy-transition.webp",
     "author": "ENERGY.GOV / U.S. Department of Energy",
