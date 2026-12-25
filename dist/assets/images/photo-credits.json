@@ -35,5 +35,71 @@
     "date": null,
     "descriptionKo": "미국 플로리다주 마이애미 컨테이너항, 촬영일 미상",
     "descriptionEn": "Container port, Miami, Florida, United States; capture date unknown"
+  },
+  {
+    "asset": "bp-refinery-photo.webp",
+    "author": "Antony-22",
+    "source": "https://commons.wikimedia.org/wiki/File:Oil_refinery_in_Houston_2018a.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/5/58/Oil_refinery_in_Houston_2018a.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "date": "2018-07-30",
+    "descriptionKo": "미국 텍사스주 휴스턴의 정유 공장, 2018년(BP 소유 시설이 아닌 자료사진)",
+    "descriptionEn": "Oil refinery in Houston, Texas, United States, 2018 (file photo; not a BP facility)"
+  },
+  {
+    "asset": "wall-street-photo.webp",
+    "author": "Mike Peel (www.mikepeel.net)",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange,_Wall_Street_1.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/0/06/New_York_Stock_Exchange%2C_Wall_Street_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "date": "2012-07-07",
+    "descriptionKo": "미국 뉴욕 맨해튼 월스트리트의 뉴욕증권거래소, 2012년",
+    "descriptionEn": "New York Stock Exchange on Wall Street, Manhattan, United States, 2012"
+  },
+  {
+    "asset": "eu-commission-photo.webp",
+    "author": "Euro Pictures",
+    "source": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2022.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Berlaymont_building_2022.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "date": "2022-10-15",
+    "descriptionKo": "벨기에 브뤼셀의 유럽연합 집행위원회 베를레몽 건물, 2022년",
+    "descriptionEn": "Berlaymont building, European Commission headquarters, Brussels, Belgium, 2022"
+  },
+  {
+    "asset": "samsung-hq-photo.webp",
+    "author": "Oskar Alexanderson",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_headquarters.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Samsung_headquarters.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "date": "2009-06-22",
+    "descriptionKo": "서울 서초구 삼성타운, 삼성전자 본사, 2009년",
+    "descriptionEn": "Samsung Town, Samsung Electronics headquarters, Seocho-gu, Seoul, 2009"
+  },
+  {
+    "asset": "steel-mill-photo.webp",
+    "author": "Zygmunt Put (Zetpe0202)",
+    "source": "https://commons.wikimedia.org/wiki/File:Sendzimir%27s_(Nowa_Huta)_steel_mill,_blast_furnace,_1_Ujastek_street,_Nowa_Huta,_Krakow,_Poland.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Sendzimir%27s_%28Nowa_Huta%29_steel_mill%2C_blast_furnace%2C_1_Ujastek_street%2C_Nowa_Huta%2C_Krakow%2C_Poland.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "date": "2011-07-16",
+    "descriptionKo": "폴란드 크라쿠프 노바후타 제철소의 고로, 2011년",
+    "descriptionEn": "Blast furnace at the Nowa Huta steelworks, Kraków, Poland, 2011"
+  },
+  {
+    "asset": "ulsan-industry-photo.webp",
+    "author": "Erinhylee",
+    "source": "https://commons.wikimedia.org/wiki/File:Ulsan_plant_of_Kolon_Industries.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/6/62/Ulsan_plant_of_Kolon_Industries.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "date": "2015-06-25",
+    "descriptionKo": "울산 석유화학산업단지 내 코오롱인더스트리 공장, 2015년",
+    "descriptionEn": "Kolon Industries plant in the Ulsan industrial complex, South Korea, 2015"
   }
 ]
