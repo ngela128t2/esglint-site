@@ -84,6 +84,13 @@ body.kids a{ color:var(--k-green-dark) }
 .kids-fact{ background:var(--k-tint) } .kids-fact h4{ margin:0 0 8px; font-size:15px; color:var(--k-green-dark) }
 .kids-fact ul{ margin:0; padding-left:1.1em } .kids-fact li{ margin:4px 0; font-size:15.5px }
 
+/* 재생에너지 종류 등 — 그림 아이콘 + 짧은 설명 카드 */
+.kids-types{ margin:14px 0 }
+.kids-type{ display:grid; grid-template-columns:52px 1fr; gap:14px; align-items:start; padding:12px 14px; border:1px solid var(--k-line); border-radius:16px; margin-bottom:10px; background:#fff }
+.kids-type .ic{ width:50px; height:50px }
+.kids-type h3{ margin:0 0 3px; font-size:17px; color:var(--k-ink); font-family:'Jua',sans-serif }
+.kids-type p{ margin:0; font-size:15px; color:#454c46; line-height:1.6 }
+
 /* 자주 묻는 질문 (FAQ) */
 .kids-faq{ background:#fff } .kids-faq h3{ margin:0 0 6px; font-size:16px; color:var(--k-ink) }
 .kids-faq dt{ font-weight:800; color:var(--k-green-dark); margin-top:12px }

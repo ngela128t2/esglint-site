@@ -29,7 +29,7 @@
   rail.className = 'kids-rail';
   rail.setAttribute('aria-label', '주제 지도');
   rail.innerHTML =
-    '<p class="kids-rail-title">🧭 탐험 지도</p>' +
+    '<p class="kids-rail-title">탐험 지도</p>' +
     '<nav class="kids-trail">' + stops + '</nav>' +
     '<a class="kids-tomain" href="' + root + 'index.html">어른 신문 ESGlint →</a>';
 
