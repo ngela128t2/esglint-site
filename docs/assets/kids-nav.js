@@ -7,6 +7,7 @@
 
   // 전체 주제(발행 순서). live:true = 읽을 수 있음, false = 준비 중.
   var TOPICS = [
+    { page: 'kids-what-is-esg',       href: 'what-is-esg.html',                 t: 'ESG가 뭐야?',           color: '#f0a93a', live: true },
     { page: 'kids-plastic-triangle', href: 'plastic-triangle.html',           t: '플라스틱 삼각형 속 숫자', color: '#35b06a', live: true },
     { page: 'kids-electricity',      href: 'where-electricity-comes-from.html', t: '전기는 어디에서 올까?',   color: '#4aa3e0', live: true },
     { page: 'kids-climate',          href: 'why-earth-is-warming.html',          t: '지구가 더워진다는 건?',   color: '#ff7a5c', live: true },
