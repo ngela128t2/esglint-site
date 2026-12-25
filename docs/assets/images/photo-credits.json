@@ -11,6 +11,17 @@
     "usedOn": "posts/kssb-disclosure"
   },
   {
+    "asset": "greenwashing.webp",
+    "author": "Fons Heijnsbroek",
+    "source": "https://commons.wikimedia.org/wiki/File:2015.04_-_Amsterdam_photo_of_Nature_in_the_city_-_A_weeping_willow_tree_in_sun-light,_early_Spring;_a_geotagged_free_urban_picture,_in_public_domain_Commons_CCO;_city_photography_by_Fons_Heijnsbroek,_The_Netherlands_(16909828140).jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "date": "2015-04-09",
+    "descriptionKo": "햇빛을 받은 버드나무의 이른 봄 초록 잎, 암스테르담(초록 이미지 상징 사진)",
+    "descriptionEn": "Fresh green willow leaves in early-spring sunlight, Amsterdam (used as a 'green image' illustration)",
+    "usedOn": "kids/is-it-really-green"
+  },
+  {
     "asset": "water-treatment.webp",
     "author": "Vraj Acharya, WELL Labs",
     "source": "https://commons.wikimedia.org/wiki/File:Doddabommasandra_Lake_STP_Bengaluru_sewage_treatment_plant_aerial_view_India.jpg",

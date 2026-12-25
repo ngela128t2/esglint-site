@@ -12,7 +12,7 @@
     { page: 'kids-climate',          href: 'why-earth-is-warming.html',          t: '지구가 더워진다는 건?',   color: '#ff7a5c', live: true },
     { page: 'kids-water',            href: 'where-water-goes.html',             t: '버린 물은 어디로 갈까?',  color: '#2f8fd0', live: true },
     { page: 'kids-food',             href: 'food-waste-and-earth.html',          t: '남긴 음식과 지구',        color: '#ffc63d', live: true },
-    { page: 'kids-greenwashing',     href: '#',                                 t: "'친환경'이면 다 친환경일까?", color: '#1f8a4c', live: false }
+    { page: 'kids-greenwashing',     href: 'is-it-really-green.html',           t: "'친환경'이면 다 친환경일까?", color: '#1f8a4c', live: true }
   ];
 
   var stops = TOPICS.map(function (x) {
