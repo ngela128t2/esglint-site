@@ -91,6 +91,18 @@ body.kids a{ color:var(--k-green-dark) }
 .kids-type h3{ margin:0 0 3px; font-size:17px; color:var(--k-ink); font-family:'Jua',sans-serif }
 .kids-type p{ margin:0; font-size:15px; color:#454c46; line-height:1.6 }
 
+/* 눌러서 확인(퀴즈) — <details>로 질문→탭→정답 */
+.kids-quiz{ border:2px solid #d6ebdd; border-radius:18px; margin:18px 0; overflow:hidden; background:var(--k-tint) }
+.kids-quiz > summary{ list-style:none; cursor:pointer; padding:15px 18px; display:flex; justify-content:space-between; align-items:center; gap:10px }
+.kids-quiz > summary::-webkit-details-marker{ display:none }
+.kids-quiz > summary .q{ font-family:'Jua',sans-serif; font-size:18px; color:var(--k-green-dark) }
+.kids-quiz > summary .hint{ font-size:12.5px; font-weight:800; color:#fff; background:var(--k-green); border-radius:999px; padding:6px 13px; white-space:nowrap }
+.kids-quiz > summary .hint i{ font-style:normal; display:inline-block; transition:transform .2s }
+.kids-quiz[open] > summary .hint{ background:#8a9b8f }
+.kids-quiz[open] > summary .hint i{ transform:rotate(180deg) }
+.kids-quiz .kids-figure{ margin:4px 0 2px }
+.kids-quiz .kids-figure figcaption{ font-size:15px; color:#2b332c; font-weight:600; margin:8px 16px 10px }
+
 /* 자주 묻는 질문 (FAQ) */
 .kids-faq{ background:#fff } .kids-faq h3{ margin:0 0 6px; font-size:16px; color:var(--k-ink) }
 .kids-faq dt{ font-weight:800; color:var(--k-green-dark); margin-top:12px }
