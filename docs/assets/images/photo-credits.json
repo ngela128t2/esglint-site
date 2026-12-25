@@ -222,5 +222,27 @@
   "descriptionKo": "파란 하늘 아래 햇빛을 받은 초록빛 언덕(ESG 입문 상징 사진)",
   "descriptionEn": "A sunlit green hillside under a blue sky (illustration for the ESG intro)",
   "usedOn": "kids/what-is-esg"
+ },
+ {
+  "asset": "tnfd-nature-photo.webp",
+  "author": "Arka talapatra",
+  "source": "https://commons.wikimedia.org/wiki/File:Bhitarkanika_Wildlife_Sanctuary,_2015_(1).jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "date": "2015-10-23",
+  "descriptionKo": "맹그로브 숲과 물길, 인도 비타르카니카 야생동물보호구역, 2015년",
+  "descriptionEn": "Mangrove forest and waterways, Bhitarkanika Wildlife Sanctuary, India, 2015",
+  "usedOn": "posts/tnfd-nature"
+ },
+ {
+  "asset": "biodiversity.webp",
+  "author": "Sherwin Carlquist",
+  "source": "https://commons.wikimedia.org/wiki/File:(Buddleia_japonica_with_bumblebee_close-up_in_Hakone,_Japan)_-_DPLA_-_8269cc0ca01620fe03d92ef36bfc7c15.jpg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "date": "1982-08",
+  "descriptionKo": "보라색 꽃(부들레아)에 앉은 호박벌, 일본 하코네",
+  "descriptionEn": "Bumblebee on Buddleia japonica flowers, Hakone, Japan",
+  "usedOn": "kids/why-many-living-things"
  }
 ]
