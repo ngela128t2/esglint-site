@@ -1,5 +1,16 @@
 [
   {
+    "asset": "kssb-disclosure-photo.webp",
+    "author": "Ox1997cow",
+    "source": "https://commons.wikimedia.org/wiki/File:Yeouido_Skyscrapers_from_Yongsan_Station.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "date": "2022-07-28",
+    "descriptionKo": "서울 여의도 고층 업무지구(FKI 타워·서울국제금융센터·파크원 타워), 2022년",
+    "descriptionEn": "High-rise business district in Yeouido, Seoul (FKI Tower, IFC Seoul, Parc1 Tower), 2022",
+    "usedOn": "posts/kssb-disclosure"
+  },
+  {
     "asset": "food-waste.webp",
     "author": "Sgroey",
     "source": "https://commons.wikimedia.org/wiki/File:Jeju_community_food_waste_disposal_bins.jpg",
