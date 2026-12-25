@@ -11,6 +11,17 @@
     "usedOn": "posts/kssb-disclosure"
   },
   {
+    "asset": "water-treatment.webp",
+    "author": "Vraj Acharya, WELL Labs",
+    "source": "https://commons.wikimedia.org/wiki/File:Doddabommasandra_Lake_STP_Bengaluru_sewage_treatment_plant_aerial_view_India.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2025-11-28",
+    "descriptionKo": "인도 벵갈루루 도다보마산드라 호수의 하수처리장 항공뷰(둥근 처리조)",
+    "descriptionEn": "Aerial view of the sewage treatment plant at Doddabommasandra Lake, Bengaluru, India",
+    "usedOn": "kids/where-water-goes"
+  },
+  {
     "asset": "food-waste.webp",
     "author": "Sgroey",
     "source": "https://commons.wikimedia.org/wiki/File:Jeju_community_food_waste_disposal_bins.jpg",

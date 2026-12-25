@@ -10,7 +10,7 @@
     { page: 'kids-plastic-triangle', href: 'plastic-triangle.html',           t: '플라스틱 삼각형 속 숫자', color: '#35b06a', live: true },
     { page: 'kids-electricity',      href: 'where-electricity-comes-from.html', t: '전기는 어디에서 올까?',   color: '#4aa3e0', live: true },
     { page: 'kids-climate',          href: 'why-earth-is-warming.html',          t: '지구가 더워진다는 건?',   color: '#ff7a5c', live: true },
-    { page: 'kids-water',            href: '#',                                 t: '버린 물은 어디로 갈까?',  color: '#2f8fd0', live: false },
+    { page: 'kids-water',            href: 'where-water-goes.html',             t: '버린 물은 어디로 갈까?',  color: '#2f8fd0', live: true },
     { page: 'kids-food',             href: 'food-waste-and-earth.html',          t: '남긴 음식과 지구',        color: '#ffc63d', live: true },
     { page: 'kids-greenwashing',     href: '#',                                 t: "'친환경'이면 다 친환경일까?", color: '#1f8a4c', live: false }
   ];
