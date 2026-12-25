@@ -1,0 +1,44 @@
+/* ESGlint 어린이 「지구 돋보기」 — 왼쪽 '탐험 지도'(전체 주제 타임라인) + 메인 사이트 버튼.
+   주제 목록을 여기서 한 번만 관리하면 모든 kids 페이지에 자동으로 뜬다. */
+(function () {
+  'use strict';
+  var root = document.body.getAttribute('data-root') || '';
+  var cur = document.body.getAttribute('data-page') || '';
+
+  // 전체 주제(발행 순서). live:true = 읽을 수 있음, false = 준비 중.
+  var TOPICS = [
+    { page: 'kids-plastic-triangle', href: 'plastic-triangle.html',           t: '플라스틱 삼각형 속 숫자', color: '#35b06a', live: true },
+    { page: 'kids-electricity',      href: 'where-electricity-comes-from.html', t: '전기는 어디에서 올까?',   color: '#4aa3e0', live: true },
+    { page: 'kids-climate',          href: '#',                                 t: '지구가 더워진다는 건?',   color: '#ff7a5c', live: false },
+    { page: 'kids-water',            href: '#',                                 t: '버린 물은 어디로 갈까?',  color: '#2f8fd0', live: false },
+    { page: 'kids-food',             href: '#',                                 t: '남긴 음식과 지구',        color: '#ffc63d', live: false },
+    { page: 'kids-greenwashing',     href: '#',                                 t: "'친환경'이면 다 친환경일까?", color: '#1f8a4c', live: false }
+  ];
+
+  var stops = TOPICS.map(function (x) {
+    var isCur = x.page === cur;
+    var cls = 'kids-stop' + (isCur ? ' current' : '') + (x.live ? '' : ' soon');
+    var dotStyle = 'border-color:' + x.color + (isCur ? ';background:' + x.color : '');
+    var label = x.t + (x.live ? '' : ' <em>곧</em>');
+    var inner = '<span class="dot" style="' + dotStyle + '"></span><span class="t">' + label + '</span>';
+    if (x.live && !isCur) return '<a class="' + cls + '" href="' + x.href + '">' + inner + '</a>';
+    return '<span class="' + cls + '">' + inner + '</span>';
+  }).join('');
+
+  var rail = document.createElement('aside');
+  rail.className = 'kids-rail';
+  rail.setAttribute('aria-label', '주제 지도');
+  rail.innerHTML =
+    '<p class="kids-rail-title">🧭 탐험 지도</p>' +
+    '<nav class="kids-trail">' + stops + '</nav>' +
+    '<a class="kids-tomain" href="' + root + 'index.html">어른 신문 ESGlint →</a>';
+
+  var main = document.querySelector('main');
+  if (main && main.parentNode) {
+    var shell = document.createElement('div');
+    shell.className = 'kids-shell';
+    main.parentNode.insertBefore(shell, main);
+    shell.appendChild(rail);
+    shell.appendChild(main);
+  }
+})();
