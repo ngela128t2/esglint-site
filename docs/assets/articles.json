@@ -1,5 +1,32 @@
 [
  {
+  "slug": "carbon-credit-claims",
+  "ts": "2026-12-26T17",
+  "img": "carbon-credits-integrity.webp",
+  "ko": {
+   "kicker": [
+    "경영",
+    "기후 주장"
+   ],
+   "cat": "경영 · 기후 주장",
+   "title": "탄소크레딧을 샀다고 감축한 것은 아니다 — 믿을 수 있는 기후 주장의 조건",
+   "lead": "탄소크레딧을 구매하면 기후행동에 자금을 보탤 수 있다. 하지만 그 구매가 기업 자체의 배출 감축과 같은 뜻은 아니다. 신뢰성은 두 질문을 분리하는 데서 시작한다.",
+   "desc": "탄소크레딧을 구매하면 기후행동에 자금을 보탤 수 있다. 하지만 그 구매가 기업 자체의 배출 감축과 같은 뜻은 아니다.",
+   "date": "2026.12.26"
+  },
+  "en": {
+   "kicker": [
+    "Management",
+    "Climate claims"
+   ],
+   "cat": "Management · Climate claims",
+   "title": "Buying carbon credits is not the same as cutting emissions — the test for a credible climate claim",
+   "lead": "Buying carbon credits can finance climate action. It does not mean that a company has cut the same amount from its own emissions. Credibility begins by keeping those two questions separate.",
+   "desc": "Buying carbon credits can finance climate action. It does not mean that a company has cut the same amount from its own emissions.",
+   "date": "26 Dec 2026"
+  }
+ },
+ {
   "slug": "science-based-targets",
   "ts": "2026-12-26T16",
   "img": "sbti-targets-photo.webp",
