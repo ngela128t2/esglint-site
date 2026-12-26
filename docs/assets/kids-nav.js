@@ -16,7 +16,8 @@
     { page: 'kids-food',             href: 'food-waste-and-earth.html',          t: '남긴 음식과 지구',        color: '#ffc63d', live: true },
     { page: 'kids-greenwashing',     href: 'is-it-really-green.html',           t: "'친환경'이면 다 친환경일까?", color: '#1f8a4c', live: true },
     { page: 'kids-biodiversity',     href: 'why-many-living-things.html',        t: '왜 여러 생물이 필요할까?', color: '#8bba3f', live: true },
-    { page: 'kids-forest',           href: 'why-forests-matter.html',           t: '숲은 왜 중요할까?',       color: '#2f8f54', live: true }
+    { page: 'kids-forest',           href: 'why-forests-matter.html',           t: '숲은 왜 중요할까?',       color: '#2f8f54', live: true },
+    { page: 'kids-can-trees-cancel-carbon', href: 'can-trees-cancel-carbon.html', t: '나무 심으면 온실가스가 사라질까?', color: '#3f9d5a', live: true }
   ];
 
   var stops = TOPICS.map(function (x) {
