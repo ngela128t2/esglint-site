@@ -266,5 +266,27 @@
   "descriptionKo": "모래밭에 남은 발자국, 미국 선셋비치(탄소발자국 상징)",
   "descriptionEn": "Footprints in sand, Sunset Beach, California (symbolising a carbon footprint)",
   "usedOn": "kids/carbon-footprint"
+ },
+ {
+  "asset": "sbti-targets-photo.webp",
+  "author": "Dori",
+  "source": "https://commons.wikimedia.org/wiki/File:Barn_wind_turbines_0504.jpg",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+  "date": "2006-10-07",
+  "descriptionKo": "농장 옆 들판에 늘어선 풍력발전기, 미국 일리노이",
+  "descriptionEn": "Wind turbines beside a barn in rural Illinois",
+  "usedOn": "posts/science-based-targets"
+ },
+ {
+  "asset": "forest.webp",
+  "author": "Mottenpriesterin",
+  "source": "https://commons.wikimedia.org/wiki/File:Anacardium_excelsum,_Caracol%C3%AD,_in_Tayrona_National_Park,_Caribbean_region,_tropical_dry_forest,_Colombia_-_2025.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "date": "2025-08-17",
+  "descriptionKo": "울창한 숲의 큰 나무, 콜롬비아 타이로나 국립공원",
+  "descriptionEn": "A mature tree in dense forest, Tayrona National Park, Colombia",
+  "usedOn": "kids/why-forests-matter"
  }
 ]
