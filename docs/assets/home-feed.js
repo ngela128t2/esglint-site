@@ -7,6 +7,10 @@
   var base = document.body.getAttribute('data-root') || '';
   var lang = (document.documentElement.getAttribute('lang') || 'ko').slice(0, 2);
   if (lang !== 'en') lang = 'ko';
+  // Shared assets (articles.json, images) live at the site root. The EN home sits at
+  // /en/ with data-root="" (correct for layout.js nav), so resolve the asset base to
+  // the site root here without disturbing data-root. KO home is already at the root.
+  var assetBase = (lang === 'en' && !base) ? '../' : base;
 
   var T = {
     ko: { read: '기사 읽기', agenda: '최신 분석', analysis: '분석', byline: 'ESGlint 편집실', crop: '크롭·리사이즈.', wm: 'Wikimedia Commons', more: '전체 기사 →' },
@@ -19,8 +23,8 @@
   }
 
   Promise.all([
-    fetch(base + 'assets/articles.json').then(function (r) { return r.json(); }),
-    fetch(base + 'assets/images/photo-credits.json').then(function (r) { return r.json(); }).catch(function () { return []; })
+    fetch(assetBase + 'assets/articles.json').then(function (r) { return r.json(); }),
+    fetch(assetBase + 'assets/images/photo-credits.json').then(function (r) { return r.json(); }).catch(function () { return []; })
   ]).then(function (res) {
     var arts = res[0] || [], credits = res[1] || [];
     if (!arts.length) return;
@@ -31,7 +35,7 @@
     credits.forEach(function (c) { byImg[c.asset] = c; });
 
     function href(a) { return 'posts/' + a.slug + '.html'; }
-    function img(a) { return base + 'assets/images/' + a.img; }
+    function img(a) { return assetBase + 'assets/images/' + a.img; }
     function L(a) { return a[lang] || {}; }
 
     function credit(a) {
