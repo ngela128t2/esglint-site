@@ -354,5 +354,16 @@
   "descriptionKo": "프랑스 툴루즈의 육상 경기장에서 100미터 출발을 준비하는 선수, 1962년",
   "descriptionEn": "An athlete preparing to start a 100-metre race in Toulouse, France, 1962",
   "usedOn": "posts/base-year-recalculation"
+ },
+ {
+  "asset": "class-waste-starting-line.webp",
+  "author": "Globetrotter19",
+  "source": "https://commons.wikimedia.org/wiki/File%3AAbfallbeh%C3%A4lter%2C_Schulname%2C_Studentenviertel%2C_2025_Dunakeszi.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "date": "2025-05",
+  "descriptionKo": "헝가리 두너케시 학생 지구의 학교 건물 앞에 놓인 여러 색깔의 쓰레기 분리 수거함, 2025년",
+  "descriptionEn": "Colour-coded waste bins outside a school in the Dunakeszi Student Quarter, Hungary, 2025",
+  "usedOn": "kids/fair-starting-line-for-waste"
  }
 ]
