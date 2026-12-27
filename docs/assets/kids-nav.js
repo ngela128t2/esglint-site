@@ -18,7 +18,8 @@
     { page: 'kids-biodiversity',     href: 'why-many-living-things.html',        t: '왜 여러 생물이 필요할까?', color: '#8bba3f', live: true },
     { page: 'kids-forest',           href: 'why-forests-matter.html',           t: '숲은 왜 중요할까?',       color: '#2f8f54', live: true },
     { page: 'kids-can-trees-cancel-carbon', href: 'can-trees-cancel-carbon.html', t: '나무 심으면 온실가스가 사라질까?', color: '#3f9d5a', live: true },
-    { page: 'kids-make-clothes-last-longer', href: 'make-clothes-last-longer.html', t: '옷을 오래 입는 계획', color: '#b06fa0', live: true }
+    { page: 'kids-make-clothes-last-longer', href: 'make-clothes-last-longer.html', t: '옷을 오래 입는 계획', color: '#b06fa0', live: true },
+    { page: 'kids-climate-promise-needs-plan', href: 'climate-promise-needs-plan.html', t: '약속엔 계획이 필요해', color: '#e4894f', live: true }
   ];
 
   var stops = TOPICS.map(function (x) {

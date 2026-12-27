@@ -332,5 +332,16 @@
   "descriptionKo": "미국 네바다주 Mount Charleston Wilderness 트레일캐니언 트레일의 어린 폰데로사소나무 숲, 2015년",
   "descriptionEn": "Young Ponderosa Pine saplings along the Trail Canyon Trail, Mount Charleston Wilderness, Nevada, United States, 2015",
   "usedOn": "kids/can-trees-cancel-carbon"
+ },
+ {
+  "asset": "climate-promise-plan.webp",
+  "author": "Aaron Dodson from The Noun Project",
+  "source": "https://commons.wikimedia.org/wiki/File%3AChecklist_Noun_project_5166.png",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "date": "2013-08-16",
+  "descriptionKo": "네 줄의 확인 칸과 글줄이 있는 계획표 그림",
+  "descriptionEn": "Checklist pictogram with four boxes and lines",
+  "usedOn": "kids/climate-promise-needs-plan"
  }
 ]
