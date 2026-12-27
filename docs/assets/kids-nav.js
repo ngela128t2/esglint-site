@@ -17,7 +17,8 @@
     { page: 'kids-greenwashing',     href: 'is-it-really-green.html',           t: "'친환경'이면 다 친환경일까?", color: '#1f8a4c', live: true },
     { page: 'kids-biodiversity',     href: 'why-many-living-things.html',        t: '왜 여러 생물이 필요할까?', color: '#8bba3f', live: true },
     { page: 'kids-forest',           href: 'why-forests-matter.html',           t: '숲은 왜 중요할까?',       color: '#2f8f54', live: true },
-    { page: 'kids-can-trees-cancel-carbon', href: 'can-trees-cancel-carbon.html', t: '나무 심으면 온실가스가 사라질까?', color: '#3f9d5a', live: true }
+    { page: 'kids-can-trees-cancel-carbon', href: 'can-trees-cancel-carbon.html', t: '나무 심으면 온실가스가 사라질까?', color: '#3f9d5a', live: true },
+    { page: 'kids-make-clothes-last-longer', href: 'make-clothes-last-longer.html', t: '옷을 오래 입는 계획', color: '#b06fa0', live: true }
   ];
 
   var stops = TOPICS.map(function (x) {

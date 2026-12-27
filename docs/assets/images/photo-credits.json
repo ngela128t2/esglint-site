@@ -1,5 +1,27 @@
 [
  {
+  "asset": "transition-plan-action.webp",
+  "author": "UuMUfQ",
+  "source": "https://commons.wikimedia.org/wiki/File%3AFeldatal_Stumpertenrod_Wind_Turbine_Foundation_Construction_Eckmannshain_202401_a.png",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "date": "2024-01-05",
+  "descriptionKo": "독일 헤센주 펠다탈에서 진행 중인 풍력발전기 기초 공사, 2024년",
+  "descriptionEn": "Wind-turbine foundation construction near Eckmannshain, Feldatal, Hesse, Germany, 2024",
+  "usedOn": "posts/climate-transition-plan"
+ },
+ {
+  "asset": "clothes-last-longer.webp",
+  "author": "Johnnybam",
+  "source": "https://commons.wikimedia.org/wiki/File%3AA_Woman_Sewing_Clothes_as_Daily_Hustle.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "date": "2026-04-30",
+  "descriptionKo": "재봉틀로 옷을 고치고 있는 사람의 손",
+  "descriptionEn": "A person sewing and repairing clothes with a sewing machine",
+  "usedOn": "kids/make-clothes-last-longer"
+ },
+ {
   "asset": "sec-climate-photo.webp",
   "author": "David (Flickr user: dbking)",
   "source": "https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg",

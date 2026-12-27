@@ -1,5 +1,32 @@
 [
  {
+  "slug": "climate-transition-plan",
+  "ts": "2026-12-27T09",
+  "img": "transition-plan-action.webp",
+  "ko": {
+   "kicker": [
+    "경영",
+    "전환계획"
+   ],
+   "cat": "경영 · 전환계획",
+   "title": "기후목표 다음에 볼 것 — 전환계획은 약속을 어떻게 실행으로 잇나",
+   "lead": "목표가 목적지를 말한다면 전환계획은 그곳으로 가는 경로다. 행동, 자원, 가정과 의존성, 진척도가 서로 이어지는지 살펴야 실행 가능성을 읽을 수 있다.",
+   "desc": "기후목표의 연도와 수치만으로는 실행 가능성을 알 수 없다. IFRS S2 전환계획 공시 지침으로 행동·자원·가정·진척도를 읽는 법을 살핀다.",
+   "date": "2026.12.27"
+  },
+  "en": {
+   "kicker": [
+    "Management",
+    "Transition plans"
+   ],
+   "cat": "Management · Transition plans",
+   "title": "What to read after a climate target — how transition plans connect pledges to delivery",
+   "lead": "If a target names the destination, a transition plan maps the route. Its credibility lies in whether actions, resources, assumptions and dependencies, and progress fit together.",
+   "desc": "A date and a number do not reveal whether a climate target can be delivered. Read actions, resources, assumptions and progress through the IFRS S2 lens.",
+   "date": "27 Dec 2026"
+  }
+ },
+ {
   "slug": "carbon-credit-claims",
   "ts": "2026-12-26T17",
   "img": "carbon-credits-integrity.webp",
