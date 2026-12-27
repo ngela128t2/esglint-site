@@ -365,5 +365,16 @@
   "descriptionKo": "헝가리 두너케시 학생 지구의 학교 건물 앞에 놓인 여러 색깔의 쓰레기 분리 수거함, 2025년",
   "descriptionEn": "Colour-coded waste bins outside a school in the Dunakeszi Student Quarter, Hungary, 2025",
   "usedOn": "kids/fair-starting-line-for-waste"
+ },
+ {
+  "asset": "target-boundary-coverage.webp",
+  "author": "NASA Earth Observatory / Wanmei Liang; Landsat data: U.S. Geological Survey",
+  "source": "https://commons.wikimedia.org/wiki/File%3AArizona%E2%80%99s_Declining_Groundwater_%28154567_-_groundwater_oli_20250712_lrg%29.jpg",
+  "license": "Public domain (U.S. Government work)",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "date": "2025-07-12",
+  "descriptionKo": "미국 애리조나주의 사막 농경지를 구획별로 보여 주는 Landsat 8 위성사진, 2025년",
+  "descriptionEn": "Landsat 8 satellite view of field parcels in the Arizona desert, United States, 2025",
+  "usedOn": "posts/target-boundary-coverage"
  }
 ]
