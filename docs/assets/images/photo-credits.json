@@ -343,5 +343,16 @@
   "descriptionKo": "네 줄의 확인 칸과 글줄이 있는 계획표 그림",
   "descriptionEn": "Checklist pictogram with four boxes and lines",
   "usedOn": "kids/climate-promise-needs-plan"
+ },
+ {
+  "asset": "base-year-comparison.webp",
+  "author": "André Cros",
+  "source": "https://commons.wikimedia.org/wiki/File%3A10.03.1962._J._Salut_au_d%C3%A9part_du_100_m._%281962%29_-_53Fi4640.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "date": "1962-03-10",
+  "descriptionKo": "프랑스 툴루즈의 육상 경기장에서 100미터 출발을 준비하는 선수, 1962년",
+  "descriptionEn": "An athlete preparing to start a 100-metre race in Toulouse, France, 1962",
+  "usedOn": "posts/base-year-recalculation"
  }
 ]

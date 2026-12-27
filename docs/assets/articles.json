@@ -1,5 +1,32 @@
 [
  {
+  "slug": "base-year-recalculation",
+  "ts": "2026-12-27T10",
+  "img": "base-year-comparison.webp",
+  "ko": {
+   "kicker": [
+    "경영",
+    "목표 신뢰성"
+   ],
+   "cat": "경영 · 목표 신뢰성",
+   "title": "회사가 달라졌는데 출발선은 그대로? — 기후목표의 기준연도 재산정",
+   "lead": "감축률은 현재 배출량과 과거의 출발점을 비교해 만든다. 인수·매각이나 산정 방법의 큰 변화로 비교 대상이 달라졌다면, 출발점도 같은 경계로 다시 계산해야 진척도를 제대로 읽을 수 있다.",
+   "desc": "인수·매각이나 산정 방법 변경 뒤에도 기후목표의 진척도를 같은 기준으로 비교하려면 기준연도 배출량을 언제, 왜 다시 계산해야 하는지 살핀다.",
+   "date": "2026.12.27"
+  },
+  "en": {
+   "kicker": [
+    "Management",
+    "Target credibility"
+   ],
+   "cat": "Management · Target credibility",
+   "title": "When the company changes, should the starting line stay put? — recalculating a climate target’s base year",
+   "lead": "A reduction rate compares today’s emissions with a past starting point. If an acquisition, divestment or accounting change alters what is being compared, the starting point may need to be recalculated on the same boundary.",
+   "desc": "When acquisitions, divestments or accounting changes alter the comparison, base-year emissions may need recalculation so climate-target progress remains meaningful.",
+   "date": "27 Dec 2026"
+  }
+ },
+ {
   "slug": "climate-transition-plan",
   "ts": "2026-12-27T09",
   "img": "transition-plan-action.webp",
