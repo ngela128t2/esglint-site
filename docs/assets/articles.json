@@ -1,5 +1,32 @@
 [
  {
+  "slug": "target-validation-vs-assurance",
+  "ts": "2026-12-28T15",
+  "img": "target-validation-assurance.webp",
+  "ko": {
+   "kicker": [
+    "경영",
+    "목표 신뢰성"
+   ],
+   "cat": "경영 · 목표 신뢰성",
+   "title": "목표가 검증됐다는 말의 범위 — SBTi 검증과 성과 인증 구분하기",
+   "lead": "“검증된 목표”는 목표 설계가 기준에 맞는다는 뜻이다. 이미 보고된 배출수치가 정확하다는 결론이나, 앞으로 목표를 달성한다는 보증까지 뜻하지는 않는다.",
+   "desc": "SBTi 목표 검증과 과거 배출정보에 대한 제3자 인증은 무엇을 각각 확인하는지, 독자가 검증 문구의 범위를 읽는 법을 정리한다.",
+   "date": "2026.12.28"
+  },
+  "en": {
+   "kicker": [
+    "Management",
+    "Target integrity"
+   ],
+   "cat": "Management · Target integrity",
+   "title": "What a validated target actually means — separating SBTi validation from performance assurance",
+   "lead": "A “validated target” means that the target’s design meets specified criteria. It is not a conclusion that reported emissions are accurate, nor a guarantee that the target will be achieved.",
+   "desc": "A practical guide to what SBTi target validation and third-party assurance over reported emissions each examine—and how to read the boundary of each conclusion.",
+   "date": "28 Dec 2026"
+  }
+ },
+ {
   "slug": "target-progress-scorecard",
   "ts": "2026-12-28T09",
   "img": "target-progress-scorecard.webp",

@@ -409,5 +409,16 @@
   "descriptionKo": "책상 위에 놓인 재사용 물병",
   "descriptionEn": "Reusable water bottle on a table",
   "usedOn": "kids/check-our-cup-goal"
+ },
+ {
+  "asset": "target-validation-assurance.webp",
+  "author": "TASS",
+  "source": "https://commons.wikimedia.org/wiki/File%3A102nd_Training_Division_%28MS%29_hosts_80th_Training_Command_%28TASS%29_2013_Best_Warrior_Competition_130417-A-KD890-389.jpg",
+  "license": "Public domain (U.S. Government work)",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "date": "2013-04-17",
+  "descriptionKo": "야외에서 나침반으로 방향을 측정하는 사람",
+  "descriptionEn": "A person taking a bearing with a compass outdoors",
+  "usedOn": "posts/target-validation-vs-assurance"
  }
 ]
