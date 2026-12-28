@@ -1,5 +1,32 @@
 [
  {
+  "slug": "absolute-vs-intensity-targets",
+  "ts": "2026-12-28T16",
+  "img": "absolute-intensity-targets.webp",
+  "ko": {
+   "kicker": [
+    "경영",
+    "목표 신뢰성"
+   ],
+   "cat": "경영 · 목표 신뢰성",
+   "title": "효율은 좋아졌는데 배출량은 늘었다? — 절대목표와 집약도목표 읽기",
+   "lead": "제품 한 단위당 배출이 줄어도 생산이 더 빠르게 늘면 총배출량은 커질 수 있다. 반대로 총량 감소가 효율 개선이 아니라 생산 축소의 결과일 수도 있다.",
+   "desc": "절대 배출목표와 집약도목표가 각각 무엇을 보여 주고 놓치는지, 생산량 변화까지 연결해 기후목표를 읽는 법을 정리한다.",
+   "date": "2026.12.28"
+  },
+  "en": {
+   "kicker": [
+    "Management",
+    "Target integrity"
+   ],
+   "cat": "Management · Target integrity",
+   "title": "Efficiency improved, so why did emissions rise? — reading absolute and intensity targets",
+   "lead": "Emissions per unit can fall while total emissions rise if production grows faster. Conversely, a lower total may reflect reduced output rather than better efficiency.",
+   "desc": "A guide to what absolute and intensity emissions targets each reveal and miss, and why production scale must be read alongside both.",
+   "date": "28 Dec 2026"
+  }
+ },
+ {
   "slug": "target-validation-vs-assurance",
   "ts": "2026-12-28T15",
   "img": "target-validation-assurance.webp",

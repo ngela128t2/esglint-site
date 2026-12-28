@@ -1,5 +1,16 @@
 [
  {
+  "asset": "absolute-intensity-targets.webp",
+  "author": "Jeff Buck",
+  "source": "https://commons.wikimedia.org/wiki/File%3AAirbus%2C_Broughton_Factory_-_geograph.org.uk_-_4945976.jpg",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "date": "2016-05-04",
+  "descriptionKo": "영국 브로턴의 항공기 공장 전경. 생산 규모와 배출 집약도를 함께 읽어야 한다는 글의 메시지를 보여 준다.",
+  "descriptionEn": "An aircraft factory in Broughton, United Kingdom, illustrating why production scale and emissions intensity need to be read together.",
+  "usedOn": "posts/absolute-vs-intensity-targets"
+ },
+ {
   "asset": "school-garden-promise-check.webp",
   "author": "USDAgov",
   "source": "https://commons.wikimedia.org/wiki/File%3A2012_D_C_Central_Kitchen_Truck_Farm_Planting_%2820120406-DM-LSC-0114%29.jpg",
