@@ -21,7 +21,8 @@
     { page: 'kids-make-clothes-last-longer', href: 'make-clothes-last-longer.html', t: '옷을 오래 입는 계획', color: '#b06fa0', live: true },
     { page: 'kids-climate-promise-needs-plan', href: 'climate-promise-needs-plan.html', t: '약속엔 계획이 필요해', color: '#e4894f', live: true },
     { page: 'kids-fair-starting-line-for-waste', href: 'fair-starting-line-for-waste.html', t: '쓰레기 줄이기, 출발선 맞추기', color: '#3f9d9d', live: true },
-    { page: 'kids-what-counts-in-waste-goal', href: 'what-counts-in-waste-goal.html', t: '줄이기 약속, 무엇까지 셀까?', color: '#6a8ec9', live: true }
+    { page: 'kids-what-counts-in-waste-goal', href: 'what-counts-in-waste-goal.html', t: '줄이기 약속, 무엇까지 셀까?', color: '#6a8ec9', live: true },
+    { page: 'kids-check-our-cup-goal', href: 'check-our-cup-goal.html', t: '컵 줄이기, 잘하고 있을까?', color: '#3fa39a', live: true }
   ];
 
   var stops = TOPICS.map(function (x) {

@@ -398,5 +398,16 @@
   "descriptionKo": "2000년 시드니 패럴림픽 육상 경기에서 선수들이 결승선을 통과하는 모습을 위에서 촬영한 사진",
   "descriptionEn": "Overhead view of runners crossing the finish line at the Sydney 2000 Paralympic Games",
   "usedOn": "posts/target-progress-scorecard"
+ },
+ {
+  "asset": "reusable-bottle-progress.webp",
+  "author": "Moheen Reeyad",
+  "source": "https://commons.wikimedia.org/wiki/File%3ABangla_WikiConference_2024_Water_Bottle_%28DSC00356%29.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "date": "2024-12-05",
+  "descriptionKo": "책상 위에 놓인 재사용 물병",
+  "descriptionEn": "Reusable water bottle on a table",
+  "usedOn": "kids/check-our-cup-goal"
  }
 ]
