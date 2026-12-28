@@ -1,5 +1,32 @@
 [
  {
+  "slug": "target-progress-scorecard",
+  "ts": "2026-12-28T09",
+  "img": "target-progress-scorecard.webp",
+  "ko": {
+   "kicker": [
+    "경영",
+    "목표 신뢰성"
+   ],
+   "cat": "경영 · 목표 신뢰성",
+   "title": "목표는 있는데 진척은 보이는가 — 기후목표 성적표 읽기",
+   "lead": "목표연도와 감축률만으로는 지금 제대로 가고 있는지 알 수 없다. 기준연도에서 무엇이 얼마나 달라졌고, 그 변화가 실제 감축인지 경계·방법 변경의 결과인지까지 연결해야 한다.",
+   "desc": "기후목표의 연간 진척을 기준연도, 현재 실적, 목표 경로, 변화 원인으로 나누어 읽는 법을 IFRS S2와 SBTi 공식 기준으로 정리한다.",
+   "date": "2026.12.28"
+  },
+  "en": {
+   "kicker": [
+    "Management",
+    "Target integrity"
+   ],
+   "cat": "Management · Target integrity",
+   "title": "The target exists—but can you see the progress? — Reading a climate-target scorecard",
+   "lead": "A target year and reduction rate do not show whether a company is on course today. Readers need to connect what changed from the base period with current performance—and distinguish physical reductions from changes in boundaries or methods.",
+   "desc": "A practical guide to reading annual climate-target progress through the base period, current performance, target pathway and drivers of change, using official IFRS S2 and SBTi sources.",
+   "date": "28 Dec 2026"
+  }
+ },
+ {
   "slug": "target-boundary-coverage",
   "ts": "2026-12-27T11",
   "img": "target-boundary-coverage.webp",

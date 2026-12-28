@@ -1,5 +1,16 @@
 [
  {
+  "asset": "what-counts-in-waste-goal.webp",
+  "author": "U.S. Department of Agriculture",
+  "source": "https://commons.wikimedia.org/wiki/File%3A20111025-FNS-RBN-School_Lunch_-_Flickr_-_USDAgov.jpg",
+  "license": "Public domain (U.S. Government work)",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "date": "2011-10-25",
+  "descriptionKo": "미국 버지니아주 알링턴의 학교 식당에서 학생들이 과일과 요거트가 담긴 아침 식사를 고르는 모습, 2011년",
+  "descriptionEn": "Students choosing a school breakfast with fruit and yogurt in Arlington, Virginia, United States, 2011",
+  "usedOn": "kids/what-counts-in-waste-goal"
+ },
+ {
   "asset": "transition-plan-action.webp",
   "author": "UuMUfQ",
   "source": "https://commons.wikimedia.org/wiki/File%3AFeldatal_Stumpertenrod_Wind_Turbine_Foundation_Construction_Eckmannshain_202401_a.png",
@@ -376,5 +387,16 @@
   "descriptionKo": "미국 애리조나주의 사막 농경지를 구획별로 보여 주는 Landsat 8 위성사진, 2025년",
   "descriptionEn": "Landsat 8 satellite view of field parcels in the Arizona desert, United States, 2025",
   "usedOn": "posts/target-boundary-coverage"
+ },
+ {
+  "asset": "target-progress-scorecard.webp",
+  "author": "Sport the library",
+  "source": "https://commons.wikimedia.org/wiki/File%3A141100_-_Athletics_track_finish_line_from_above_-_3b_-_2000_Sydney_race_photo.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "date": "2000-11-14",
+  "descriptionKo": "2000년 시드니 패럴림픽 육상 경기에서 선수들이 결승선을 통과하는 모습을 위에서 촬영한 사진",
+  "descriptionEn": "Overhead view of runners crossing the finish line at the Sydney 2000 Paralympic Games",
+  "usedOn": "posts/target-progress-scorecard"
  }
 ]
