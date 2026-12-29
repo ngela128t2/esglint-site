@@ -1,5 +1,32 @@
 [
  {
+  "slug": "scope-two-dual-reporting",
+  "ts": "2026-12-29T09",
+  "img": "scope-two-dual-reporting.webp",
+  "ko": {
+   "kicker": [
+    "공시",
+    "탄소회계"
+   ],
+   "cat": "공시 · 탄소회계",
+   "title": "스코프 2 배출량은 왜 두 가지일까",
+   "lead": "전력 사용량이 그대로여도 스코프 2 배출량은 달라질 수 있다. 같은 활동에 서로 다른 배출계수를 적용한 두 수치를 함께 읽어야 하는 이유다.",
+   "desc": "지역기반과 시장기반 스코프 2 배출량이 다른 이유와 기업 감축목표의 진척을 같은 방식으로 비교하는 법을 살펴본다.",
+   "date": "2026.12.29"
+  },
+  "en": {
+   "kicker": [
+    "Disclosure",
+    "Carbon accounting"
+   ],
+   "cat": "Disclosure · Carbon accounting",
+   "title": "Why Scope 2 has two emissions figures",
+   "lead": "Scope 2 emissions can change even when electricity use does not. The two figures apply different emission factors to the same activity, so they need to be read together.",
+   "desc": "How location-based and market-based Scope 2 figures can diverge, and how to track a corporate reduction target on a consistent basis.",
+   "date": "29 Dec 2026"
+  }
+ },
+ {
   "slug": "absolute-vs-intensity-targets",
   "ts": "2026-12-28T16",
   "img": "absolute-intensity-targets.webp",
