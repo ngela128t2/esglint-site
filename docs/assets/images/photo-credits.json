@@ -1,5 +1,16 @@
 [
  {
+  "asset": "measured-or-estimated-water.webp",
+  "author": "Rhetos",
+  "source": "https://commons.wikimedia.org/wiki/File:Ein_Mikroliter_(Messbecher).jpg",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "date": "2021-05-14",
+  "descriptionKo": "파란 숫자와 눈금이 표시된 손잡이 달린 계량컵",
+  "descriptionEn": "Measuring jug with blue graduations and a handle",
+  "usedOn": "kids/measured-or-estimated-water"
+ },
+ {
   "asset": "paper-per-worksheet.webp",
   "author": "Jonathan Joseph Bondhus",
   "source": "https://commons.wikimedia.org/wiki/File:Stack_of_Copy_Paper.jpg",
