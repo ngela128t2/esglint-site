@@ -1,5 +1,16 @@
 [
  {
+  "asset": "paper-per-worksheet.webp",
+  "author": "Jonathan Joseph Bondhus",
+  "source": "https://commons.wikimedia.org/wiki/File:Stack_of_Copy_Paper.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "date": "2011-07-11",
+  "descriptionKo": "글이 인쇄된 종이가 두툼하게 쌓여 있는 모습",
+  "descriptionEn": "Stack of copy paper with placeholder text on the top sheet",
+  "usedOn": "kids/paper-per-worksheet"
+ },
+ {
   "asset": "scope-two-dual-reporting.webp",
   "author": "Dinkun Chen",
   "source": "https://commons.wikimedia.org/wiki/File:A_TRANSMISSION_TOWER_IN_SHENZHEN.jpg",
