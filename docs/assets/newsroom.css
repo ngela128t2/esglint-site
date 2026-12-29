@@ -103,7 +103,7 @@ html[lang=en] .article-page .article-body p{letter-spacing:0;line-height:1.8}
 
 html[lang=ko] header.site .brand{white-space:nowrap}
 html[lang=ko] header.site .brand .brand-ko{font-family:var(--news-font);font-weight:550;font-size:18px;letter-spacing:-.03em;color:#4b5a53;vertical-align:baseline}
-html[lang=ko] header.site .brand .brand-ko::before{content:" — ";color:#b7beb9;font-weight:400}
+html[lang=ko] header.site .brand .brand-ko::before{content:" · ";color:#b7beb9;font-weight:400}
 footer.site .footer-tag{font-weight:600;color:var(--ink,#171c1a)}
 footer.site .footer-copyright{margin-top:14px;font-size:11px;letter-spacing:.01em;opacity:.8}
 

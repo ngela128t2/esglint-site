@@ -63,7 +63,7 @@
     "목표 신뢰성"
    ],
    "cat": "경영 · 목표 신뢰성",
-   "title": "효율은 좋아졌는데 배출량은 늘었다? — 절대목표와 집약도목표 읽기",
+   "title": "효율은 좋아졌는데 배출량은 늘었다? 절대목표와 집약도목표 읽기",
    "lead": "제품 한 단위당 배출이 줄어도 생산이 더 빠르게 늘면 총배출량은 커질 수 있다. 반대로 총량 감소가 효율 개선이 아니라 생산 축소의 결과일 수도 있다.",
    "desc": "절대 배출목표와 집약도목표가 각각 무엇을 보여 주고 놓치는지, 생산량 변화까지 연결해 기후목표를 읽는 법을 정리한다.",
    "date": "2026.12.28"
@@ -74,7 +74,7 @@
     "Target integrity"
    ],
    "cat": "Management · Target integrity",
-   "title": "Efficiency improved, so why did emissions rise? — reading absolute and intensity targets",
+   "title": "Efficiency improved, so why did emissions rise? Reading absolute and intensity targets",
    "lead": "Emissions per unit can fall while total emissions rise if production grows faster. Conversely, a lower total may reflect reduced output rather than better efficiency.",
    "desc": "A guide to what absolute and intensity emissions targets each reveal and miss, and why production scale must be read alongside both.",
    "date": "28 Dec 2026"
@@ -90,7 +90,7 @@
     "목표 신뢰성"
    ],
    "cat": "경영 · 목표 신뢰성",
-   "title": "목표가 검증됐다는 말의 범위 — SBTi 검증과 성과 인증 구분하기",
+   "title": "목표가 검증됐다는 말의 범위: SBTi 검증과 성과 인증 구분하기",
    "lead": "“검증된 목표”는 목표 설계가 기준에 맞는다는 뜻이다. 이미 보고된 배출수치가 정확하다는 결론이나, 앞으로 목표를 달성한다는 보증까지 뜻하지는 않는다.",
    "desc": "SBTi 목표 검증과 과거 배출정보에 대한 제3자 인증은 무엇을 각각 확인하는지, 독자가 검증 문구의 범위를 읽는 법을 정리한다.",
    "date": "2026.12.28"
@@ -101,9 +101,9 @@
     "Target integrity"
    ],
    "cat": "Management · Target integrity",
-   "title": "What a validated target actually means — separating SBTi validation from performance assurance",
+   "title": "What a validated target actually means: separating SBTi validation from performance assurance",
    "lead": "A “validated target” means that the target’s design meets specified criteria. It is not a conclusion that reported emissions are accurate, nor a guarantee that the target will be achieved.",
-   "desc": "A practical guide to what SBTi target validation and third-party assurance over reported emissions each examine—and how to read the boundary of each conclusion.",
+   "desc": "A practical guide to what SBTi target validation and third-party assurance over reported emissions each examine, and how to read the boundary of each conclusion.",
    "date": "28 Dec 2026"
   }
  },
@@ -117,7 +117,7 @@
     "목표 신뢰성"
    ],
    "cat": "경영 · 목표 신뢰성",
-   "title": "목표는 있는데 진척은 보이는가 — 기후목표 성적표 읽기",
+   "title": "목표는 있는데 진척은 보이는가? 기후목표 성적표 읽기",
    "lead": "목표연도와 감축률만으로는 지금 제대로 가고 있는지 알 수 없다. 기준연도에서 무엇이 얼마나 달라졌고, 그 변화가 실제 감축인지 경계·방법 변경의 결과인지까지 연결해야 한다.",
    "desc": "기후목표의 연간 진척을 기준연도, 현재 실적, 목표 경로, 변화 원인으로 나누어 읽는 법을 IFRS S2와 SBTi 공식 기준으로 정리한다.",
    "date": "2026.12.28"
@@ -128,8 +128,8 @@
     "Target integrity"
    ],
    "cat": "Management · Target integrity",
-   "title": "The target exists—but can you see the progress? — Reading a climate-target scorecard",
-   "lead": "A target year and reduction rate do not show whether a company is on course today. Readers need to connect what changed from the base period with current performance—and distinguish physical reductions from changes in boundaries or methods.",
+   "title": "The target exists, but can you see the progress? Reading a climate-target scorecard",
+   "lead": "A target year and reduction rate do not show whether a company is on course today. Readers need to connect what changed from the base period with current performance, and distinguish physical reductions from changes in boundaries or methods.",
    "desc": "A practical guide to reading annual climate-target progress through the base period, current performance, target pathway and drivers of change, using official IFRS S2 and SBTi sources.",
    "date": "28 Dec 2026"
   }
@@ -144,7 +144,7 @@
     "목표 신뢰성"
    ],
    "cat": "경영 · 목표 신뢰성",
-   "title": "목표 밖의 배출은 어디에 있나 — 기후목표의 경계와 포함률 읽기",
+   "title": "목표 밖의 배출은 어디에 있나? 기후목표의 경계와 포함률 읽기",
    "lead": "“2030년까지 40% 감축”이라는 문장만으로는 목표의 크기를 알 수 없다. 회사 전체인지 일부 사업인지, 직접 배출만인지 가치사슬까지인지에 따라 같은 비율의 뜻이 달라진다.",
    "desc": "기후목표가 회사 전체와 가치사슬의 어느 배출을 포함하는지, IFRS S2와 GHG Protocol 기준으로 목표 경계와 제외 항목을 읽는 법을 정리한다.",
    "date": "2026.12.27"
@@ -155,7 +155,7 @@
     "Target integrity"
    ],
    "cat": "Management · Target integrity",
-   "title": "What emissions sit outside the target? — Reading climate-target boundaries and coverage",
+   "title": "What emissions sit outside the target? Reading climate-target boundaries and coverage",
    "lead": "“A 40% reduction by 2030” does not reveal the size of a target. The same percentage means something different depending on whether it covers the whole company or one unit, and direct operations or the value chain.",
    "desc": "A practical guide to reading which entities, operations and value-chain emissions a climate target covers, using official IFRS S2 and GHG Protocol sources.",
    "date": "27 Dec 2026"
@@ -171,7 +171,7 @@
     "목표 신뢰성"
    ],
    "cat": "경영 · 목표 신뢰성",
-   "title": "회사가 달라졌는데 출발선은 그대로? — 기후목표의 기준연도 재산정",
+   "title": "회사가 달라졌는데 출발선은 그대로? 기후목표의 기준연도 재산정",
    "lead": "감축률은 현재 배출량과 과거의 출발점을 비교해 만든다. 인수·매각이나 산정 방법의 큰 변화로 비교 대상이 달라졌다면, 출발점도 같은 경계로 다시 계산해야 진척도를 제대로 읽을 수 있다.",
    "desc": "인수·매각이나 산정 방법 변경 뒤에도 기후목표의 진척도를 같은 기준으로 비교하려면 기준연도 배출량을 언제, 왜 다시 계산해야 하는지 살핀다.",
    "date": "2026.12.27"
@@ -182,7 +182,7 @@
     "Target credibility"
    ],
    "cat": "Management · Target credibility",
-   "title": "When the company changes, should the starting line stay put? — recalculating a climate target’s base year",
+   "title": "When the company changes, should the starting line stay put? Recalculating a climate target’s base year",
    "lead": "A reduction rate compares today’s emissions with a past starting point. If an acquisition, divestment or accounting change alters what is being compared, the starting point may need to be recalculated on the same boundary.",
    "desc": "When acquisitions, divestments or accounting changes alter the comparison, base-year emissions may need recalculation so climate-target progress remains meaningful.",
    "date": "27 Dec 2026"
@@ -198,7 +198,7 @@
     "전환계획"
    ],
    "cat": "경영 · 전환계획",
-   "title": "기후목표 다음에 볼 것 — 전환계획은 약속을 어떻게 실행으로 잇나",
+   "title": "기후목표 다음에 볼 것: 전환계획은 약속을 어떻게 실행으로 잇나",
    "lead": "목표가 목적지를 말한다면 전환계획은 그곳으로 가는 경로다. 행동, 자원, 가정과 의존성, 진척도가 서로 이어지는지 살펴야 실행 가능성을 읽을 수 있다.",
    "desc": "기후목표의 연도와 수치만으로는 실행 가능성을 알 수 없다. IFRS S2 전환계획 공시 지침으로 행동·자원·가정·진척도를 읽는 법을 살핀다.",
    "date": "2026.12.27"
@@ -209,7 +209,7 @@
     "Transition plans"
    ],
    "cat": "Management · Transition plans",
-   "title": "What to read after a climate target — how transition plans connect pledges to delivery",
+   "title": "What to read after a climate target: how transition plans connect pledges to delivery",
    "lead": "If a target names the destination, a transition plan maps the route. Its credibility lies in whether actions, resources, assumptions and dependencies, and progress fit together.",
    "desc": "A date and a number do not reveal whether a climate target can be delivered. Read actions, resources, assumptions and progress through the IFRS S2 lens.",
    "date": "27 Dec 2026"
@@ -225,7 +225,7 @@
     "기후 주장"
    ],
    "cat": "경영 · 기후 주장",
-   "title": "탄소크레딧을 샀다고 감축한 것은 아니다 — 믿을 수 있는 기후 주장의 조건",
+   "title": "탄소크레딧을 샀다고 감축한 것은 아니다: 믿을 수 있는 기후 주장의 조건",
    "lead": "탄소크레딧을 구매하면 기후행동에 자금을 보탤 수 있다. 하지만 그 구매가 기업 자체의 배출 감축과 같은 뜻은 아니다. 신뢰성은 두 질문을 분리하는 데서 시작한다.",
    "desc": "탄소크레딧을 구매하면 기후행동에 자금을 보탤 수 있다. 하지만 그 구매가 기업 자체의 배출 감축과 같은 뜻은 아니다.",
    "date": "2026.12.26"
@@ -236,7 +236,7 @@
     "Climate claims"
    ],
    "cat": "Management · Climate claims",
-   "title": "Buying carbon credits is not the same as cutting emissions — the test for a credible climate claim",
+   "title": "Buying carbon credits is not the same as cutting emissions: the test for a credible climate claim",
    "lead": "Buying carbon credits can finance climate action. It does not mean that a company has cut the same amount from its own emissions. Credibility begins by keeping those two questions separate.",
    "desc": "Buying carbon credits can finance climate action. It does not mean that a company has cut the same amount from its own emissions.",
    "date": "26 Dec 2026"
@@ -252,7 +252,7 @@
     "넷제로"
    ],
    "cat": "경영 · 넷제로",
-   "title": "'넷제로' 선언은 많다 — 믿을 수 있는 목표는 무엇이 다른가",
+   "title": "'넷제로' 선언은 많다. 믿을 수 있는 목표는 무엇이 다른가",
    "lead": "\"2050년 넷제로\"를 내건 기업은 셀 수 없이 많다. 그러나 '선언'과 '믿을 수 있는 목표'는 다르다. 무엇이 목표를 신뢰할 만하게 만드는가. 과학기반 목표(SBTi)가 그 기준을 제시한다.",
    "desc": "\"2050년 넷제로\"를 내건 기업은 셀 수 없이 많다.",
    "date": "2026.12.26"
@@ -263,7 +263,7 @@
     "Net zero"
    ],
    "cat": "Management · Net zero",
-   "title": "Plenty of 'net zero' pledges — what makes a target credible",
+   "title": "Plenty of 'net zero' pledges: what makes a target credible",
    "lead": "Countless companies have announced \"net zero by 2050.\" But a pledge and a credible target are not the same. What makes a target trustworthy? Science-based targets (SBTi) set out the criteria.",
    "desc": "Countless companies have announced \"net zero by 2050.\" But a pledge and a credible target are not the same.",
    "date": "26 Dec 2026"
@@ -279,7 +279,7 @@
     "국제"
    ],
    "cat": "공시 · 국제",
-   "title": "공시 다음은 '확인' — 지속가능성 정보는 누가 검증하나",
+   "title": "공시 다음은 '확인': 지속가능성 정보는 누가 검증하나",
    "lead": "기업이 ESG 정보를 공시해도, '그게 사실인가'는 별개의 문제다. 공시된 숫자를 제3자가 점검해 신뢰를 더하는 일이 '확인(assurance)'이다. 2024년, 그 확인을 위한 세계 공통 기준 ISSA 5000이 나왔다.",
    "desc": "기업이 ESG 정보를 공시해도, '그게 사실인가'는 별개의 문제다.",
    "date": "2026.12.26"
@@ -290,8 +290,8 @@
     "International"
    ],
    "cat": "Disclosure · International",
-   "title": "After disclosure comes assurance — who verifies sustainability information",
-   "lead": "A company can disclose ESG information, but whether it is true is a separate question. Having an independent third party check the disclosed figures and add credibility is \"assurance.\" In 2024, ISSA 5000 — the global baseline for that assurance — arrived.",
+   "title": "After disclosure comes assurance: who verifies sustainability information",
+   "lead": "A company can disclose ESG information, but whether it is true is a separate question. Having an independent third party check the disclosed figures and add credibility is \"assurance.\" In 2024, the global baseline for that assurance arrived: ISSA 5000.",
    "desc": "A company can disclose ESG information, but whether it is true is a separate question.",
    "date": "26 Dec 2026"
   }
@@ -306,7 +306,7 @@
     "국제"
    ],
    "cat": "공시 · 국제",
-   "title": "기후 '너머'의 공시 — 자연·생물다양성을 재무로 말하다",
+   "title": "기후 '너머'의 공시, 자연·생물다양성을 재무로 말하다",
    "lead": "공시의 눈은 기후에서 멈추지 않는다. TNFD는 기업이 자연에 '의존'하고 자연에 '영향'을 주는 두 방향을, 투자자가 읽을 수 있는 재무정보로 공개하자고 제안한다. 기후를 다룬 TCFD의 다음 장이다.",
    "desc": "공시의 눈은 기후에서 멈추지 않는다.",
    "date": "2026.12.26"
@@ -317,8 +317,8 @@
     "International"
    ],
    "cat": "Disclosure · International",
-   "title": "Beyond climate — disclosing nature and biodiversity",
-   "lead": "Disclosure does not stop at climate. The TNFD proposes that companies disclose both their dependencies on nature and their impacts on it — as financial information investors can read. It is the next chapter after the climate-focused TCFD.",
+   "title": "Beyond climate: disclosing nature and biodiversity",
+   "lead": "Disclosure does not stop at climate. The TNFD proposes that companies disclose both their dependencies on nature and their impacts on it, as financial information investors can read. It is the next chapter after the climate-focused TCFD.",
    "desc": "Disclosure does not stop at climate.",
    "date": "26 Dec 2026"
   }
@@ -333,7 +333,7 @@
     "국제"
    ],
    "cat": "공시 · 국제",
-   "title": "ESG 공시의 '세계 공통어' — ISSB 기준은 어디까지 왔나",
+   "title": "ESG 공시의 '세계 공통어', ISSB 기준은 어디까지 왔나",
    "lead": "2023년 ISSB가 IFRS S1·S2를 내놓은 뒤, 거의 40개 관할권이 이 기준을 채택하거나 쓰고 있다. 그러나 '하나의 세계 기준'이 곧 '하나의 의무'는 아니다. 기준은 공통어, 적용은 나라마다 다르다.",
    "desc": "2023년 ISSB가 IFRS S1·S2를 내놓은 뒤, 거의 40개 관할권이 이 기준을 채택하거나 쓰고 있다.",
    "date": "2026.12.26"
@@ -344,7 +344,7 @@
     "International"
    ],
    "cat": "Disclosure · International",
-   "title": "A common language for ESG disclosure — how far has the ISSB come?",
+   "title": "A common language for ESG disclosure: how far has the ISSB come?",
    "lead": "Since the ISSB issued IFRS S1 and S2 in 2023, nearly 40 jurisdictions have adopted or are using the standards. But a single global standard is not a single mandate. The standard is a common language; the way it is applied differs by country.",
    "desc": "Since the ISSB issued IFRS S1 and S2 in 2023, nearly 40 jurisdictions have adopted or are using the standards.",
    "date": "26 Dec 2026"
@@ -360,7 +360,7 @@
     "미국"
    ],
    "cat": "공시 · 미국",
-   "title": "채택됐지만 한 번도 시행되지 않은 규칙 — 미국 SEC 기후공시",
+   "title": "채택됐지만 한 번도 시행되지 않은 규칙, 미국 SEC 기후공시",
    "lead": "미국 증권거래위원회(SEC)는 2024년 3월 기후공시 규칙을 채택했다. 그러나 한 달 뒤 스스로 시행을 멈췄고, 2025년 법정 방어를 철회한 뒤 2026년엔 폐지를 제안했다. '채택'과 '시행'은 다른 말이다.",
    "desc": "미국 증권거래위원회(SEC)는 2024년 3월 기후공시 규칙을 채택했다.",
    "date": "2026.12.26"
@@ -371,7 +371,7 @@
     "United States"
    ],
    "cat": "Disclosure · United States",
-   "title": "Adopted but never in force — the US SEC climate rule",
+   "title": "Adopted but never in force: the US SEC climate rule",
    "lead": "The US Securities and Exchange Commission adopted climate disclosure rules in March 2024. A month later it stayed them itself; in 2025 it withdrew its court defense; and in 2026 it proposed to rescind them. \"Adopted\" and \"in force\" are not the same.",
    "desc": "The US Securities and Exchange Commission adopted climate disclosure rules in March 2024.",
    "date": "26 Dec 2026"
@@ -426,7 +426,7 @@
    ],
    "cat": "Disclosure · EU",
    "title": "Why the EU narrowed its sustainability-reporting rules",
-   "lead": "In 2025 the EU's Omnibus package narrowed CSRD to companies with over 1,000 employees and €450m net turnover. It is a simplification, not a repeal — and the timing delay and the scope change are different measures.",
+   "lead": "In 2025 the EU's Omnibus package narrowed CSRD to companies with over 1,000 employees and €450m net turnover. It is a simplification, not a repeal, and the timing delay and the scope change are different measures.",
    "desc": "In 2025 the EU's Omnibus package narrowed CSRD to companies with over 1,000 employees and €450m net turnover.",
    "date": "25 Dec 2026"
   }
@@ -468,7 +468,7 @@
     "한국"
    ],
    "cat": "경제 · 한국",
-   "title": "한국의 탄소 가격은 왜 낮은가 — 목표가 약해서가 아니다",
+   "title": "한국의 탄소 가격은 왜 낮은가? 목표가 약해서가 아니다",
    "lead": "한국 배출권(KAU) 가격은 2024~2025년 대체로 톤당 8천~1만2천 원대에 머물렀다. 낮은 가격은 감축 목표가 약해서가 아니라 무상할당·잉여·거래 설계 때문이다.",
    "desc": "한국 배출권(KAU) 가격은 2024~2025년 대체로 톤당 8천~1만2천 원대에 머물렀다.",
    "date": "2026.12.25"
@@ -479,7 +479,7 @@
     "Korea"
    ],
    "cat": "Economy · Korea",
-   "title": "Why Korea's carbon price is low — and why that is not a weak target",
+   "title": "Why Korea's carbon price is low, and why that is not a weak target",
    "lead": "Korea's emission allowance (KAU) traded mostly around KRW 8,000–12,000 a tonne in 2024–2025. The low price reflects free allocation, surplus and market design, not a weak reduction target.",
    "desc": "Korea's emission allowance (KAU) traded mostly around KRW 8,000–12,000 a tonne in 2024–2025.",
    "date": "25 Dec 2026"

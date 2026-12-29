@@ -20,7 +20,7 @@
     zh: 'ESGlint<span class="brand-ko">披露之外</span>'
   };
   var TAGLINE = {ko:'ESG로 읽는 기업과 경제', en:'Business & economy through an ESG lens', zh:'从ESG看企业与经济'};
-  var DRAFTBAR = {ko:'ESGlint · 공시 너머 — ESG 경영·공시·경제 저널', en:'ESGlint · Independent ESG journal', zh:'ESGlint · 披露之外 — ESG经营·信息披露·经济杂志'};
+  var DRAFTBAR = {ko:'ESGlint · 공시 너머: ESG 경영·공시·경제 저널', en:'ESGlint · Independent ESG journal', zh:'ESGlint · 披露之外：ESG经营·信息披露·经济杂志'};
   var NAVLABEL = {ko:'주 메뉴', en:'Main navigation', zh:'主菜单'};
   var names = NAMES[lang];
 
@@ -116,7 +116,7 @@
   dense.rel = 'stylesheet'; dense.href = new URL('dense.css', document.currentScript.src).href;
   document.head.appendChild(dense);
   var newsroom = document.querySelector('link[data-newsroom]') || document.createElement('link');
-  newsroom.rel = 'stylesheet'; newsroom.href = new URL('newsroom.css?v=3', document.currentScript.src).href;
+  newsroom.rel = 'stylesheet'; newsroom.href = new URL('newsroom.css?v=4', document.currentScript.src).href;
   newsroom.setAttribute('data-newsroom',''); document.head.appendChild(newsroom);
 
   var MORE = {ko:'관련 기사', en:'Related articles', zh:'延伸阅读'};
