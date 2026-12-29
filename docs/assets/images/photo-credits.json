@@ -475,5 +475,16 @@
   "descriptionKo": "야외에서 나침반으로 방향을 측정하는 사람",
   "descriptionEn": "A person taking a bearing with a compass outdoors",
   "usedOn": "posts/target-validation-vs-assurance"
+ },
+ {
+  "asset": "emissions-data-quality.webp",
+  "author": "Lee Ann Ratledge",
+  "source": "https://commons.wikimedia.org/wiki/File:Intermodal_Freight_Containers_on_Flat_Cars_-_Knoxville,_Tennessee_-_November_8,_2014.jpg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "date": "2014-11-08",
+  "descriptionKo": "컨테이너를 실은 화물열차, 미국 테네시주 녹스빌",
+  "descriptionEn": "A freight train carrying containers in Knoxville, Tennessee",
+  "usedOn": "posts/emissions-data-quality"
  }
 ]

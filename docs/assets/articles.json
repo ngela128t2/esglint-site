@@ -1,5 +1,32 @@
 [
  {
+  "slug": "emissions-data-quality",
+  "ts": "2026-12-29T14",
+  "img": "emissions-data-quality.webp",
+  "ko": {
+   "kicker": [
+    "공시",
+    "탄소회계"
+   ],
+   "cat": "공시 · 탄소회계",
+   "title": "배출량 공시에서 무엇을 재고 무엇을 추정했을까",
+   "lead": "운송 거리를 실제로 재도 배출량은 평균 배출계수로 추정할 수 있다. 공시에서 확인할 것은 어떤 입력값을 어디서 얻었고 어떤 가정으로 계산했는지다.",
+   "desc": "스코프 3 운송 배출량을 예로 활동기록, 배출계수, 대체값을 구분하고 자료가 바뀐 해의 감축 실적을 읽는 법을 살펴본다.",
+   "date": "2026.12.29"
+  },
+  "en": {
+   "kicker": [
+    "Disclosure",
+    "Carbon accounting"
+   ],
+   "cat": "Disclosure · Carbon accounting",
+   "title": "What was measured and what was estimated in reported emissions?",
+   "lead": "A shipment’s distance can be measured while its emissions are estimated using an average factor. The disclosure should show where the inputs came from and which assumptions went into the calculation.",
+   "desc": "A Scope 3 freight example shows how to distinguish activity records, emission factors and proxy data, and how to read progress when inputs change.",
+   "date": "29 Dec 2026"
+  }
+ },
+ {
   "slug": "scope-two-dual-reporting",
   "ts": "2026-12-29T09",
   "img": "scope-two-dual-reporting.webp",
