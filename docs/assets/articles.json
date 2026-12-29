@@ -1,5 +1,86 @@
 [
  {
+  "slug": "check-sbti-approved-target",
+  "ts": "2026-12-29T16",
+  "img": "check-sbti-approved-target.webp",
+  "ko": {
+   "kicker": [
+    "경영",
+    "넷제로"
+   ],
+   "cat": "경영 · 넷제로",
+   "title": "기업의 SBTi 넷제로 목표 승인 여부는 어떻게 확인하나요?",
+   "lead": "대시보드의 넷제로 상태 열에 ‘Validated Targets’가 있는지 보고, 상세 화면에서 목표 문구와 개별 상태까지 확인한다.",
+   "desc": "공식 대시보드에서 회사명을 검색하고 단기목표와 넷제로 목표의 검증 상태를 확인하는 방법입니다.",
+   "date": "2026.12.29"
+  },
+  "en": {
+   "kicker": [
+    "Management",
+    "Net zero"
+   ],
+   "cat": "Management · Net zero",
+   "title": "How do I check if a company’s net-zero target is SBTi-approved?",
+   "lead": "Look for “Validated Targets” in the dashboard’s net-zero column, then open the details to read the target wording and its individual status.",
+   "desc": "Use the official SBTi dashboard to look up a company and check its near-term and net-zero target statuses.",
+   "date": "29 Dec 2026"
+  }
+ },
+ {
+  "slug": "carbon-offsets-science-based-targets",
+  "ts": "2026-12-29T15:30",
+  "img": "carbon-offsets-science-based-targets.webp",
+  "ko": {
+   "kicker": [
+    "경영",
+    "넷제로"
+   ],
+   "cat": "경영 · 넷제로",
+   "title": "탄소 상쇄 크레딧으로 SBTi 과학기반 목표를 달성할 수 있나요?",
+   "lead": "크레딧은 단기·장기 감축 목표의 실적이 될 수 없다. 장기 목표를 달성한 뒤 남은 배출을 중화할 때만 요건을 갖춘 제거 크레딧을 쓸 수 있다.",
+   "desc": "탄소 상쇄 크레딧은 SBTi 단기·장기 감축 목표에 산입할 수 없습니다. 잔여배출 중화에 제거 크레딧을 쓸 수 있는 조건과 가치사슬 밖 감축의 역할을 살펴봅니다.",
+   "date": "2026.12.29"
+  },
+  "en": {
+   "kicker": [
+    "Management",
+    "Net zero"
+   ],
+   "cat": "Management · Net zero",
+   "title": "Can carbon offsets count toward SBTi targets?",
+   "lead": "Credits cannot count toward near-term or long-term reduction targets. Eligible removal credits have a role only in neutralizing what remains after the long-term target is met.",
+   "desc": "Carbon offsets cannot count toward SBTi near-term or long-term reduction targets. Learn when removal credits can neutralize residual emissions and how to report beyond-value-chain mitigation.",
+   "date": "29 Dec 2026"
+  }
+ },
+ {
+  "slug": "net-zero-vs-carbon-neutral",
+  "ts": "2026-12-29T15",
+  "img": "net-zero-vs-carbon-neutral.webp",
+  "ko": {
+   "kicker": [
+    "경영",
+    "넷제로"
+   ],
+   "cat": "경영 · 넷제로",
+   "title": "넷제로, 탄소중립, 과학기반 목표의 차이는?",
+   "lead": "넷제로와 탄소중립은 도달한 상태이고 과학기반 목표는 앞으로의 감축 목표다. 남은 배출을 처리하는 방법도 서로 다르다.",
+   "desc": "넷제로, 탄소중립, 과학기반 목표의 정의와 감축 요건, 상쇄 사용, 확인 주체를 비교합니다. 기업 광고와 SBTi 검증 상태를 확인하는 방법도 살펴봅니다.",
+   "date": "2026.12.29"
+  },
+  "en": {
+   "kicker": [
+    "Management",
+    "Net zero"
+   ],
+   "cat": "Management · Net zero",
+   "title": "How do net zero, carbon neutrality and science-based targets differ?",
+   "lead": "Net zero and carbon neutrality describe a state, while a science-based target is a goal for future cuts. They also differ in how remaining emissions are handled.",
+   "desc": "Compare net zero, carbon neutrality and science-based targets by definition, emissions cuts, offsets and who checks them. See how to read corporate claims and check SBTi validation.",
+   "date": "29 Dec 2026"
+  }
+ },
+ {
   "slug": "emissions-data-quality",
   "ts": "2026-12-29T14",
   "img": "emissions-data-quality.webp",

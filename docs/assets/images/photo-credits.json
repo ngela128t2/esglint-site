@@ -486,5 +486,38 @@
   "descriptionKo": "컨테이너를 실은 화물열차, 미국 테네시주 녹스빌",
   "descriptionEn": "A freight train carrying containers in Knoxville, Tennessee",
   "usedOn": "posts/emissions-data-quality"
+ },
+ {
+  "asset": "net-zero-vs-carbon-neutral.webp",
+  "author": "Fod",
+  "source": "https://commons.wikimedia.org/wiki/File%3A20220219_Middelgrunden_01.JPG",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "date": "2022-02-19",
+  "descriptionKo": "바다 위에 줄지어 늘어선 미델그룬덴 해상풍력 발전기",
+  "descriptionEn": "A row of turbines at the Middelgrunden offshore wind farm",
+  "usedOn": "posts/net-zero-vs-carbon-neutral"
+ },
+ {
+  "asset": "carbon-offsets-science-based-targets.webp",
+  "author": "Denkrahm",
+  "source": "https://commons.wikimedia.org/wiki/File:Afsluitdijk_-_wind_turbines.jpg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "date": "2025-12-28",
+  "descriptionKo": "네덜란드 아프슬라위트데이크 인근 물 위에 늘어선 풍력발전기",
+  "descriptionEn": "Rows of wind turbines in the water near the Afsluitdijk in the Netherlands",
+  "usedOn": "posts/carbon-offsets-science-based-targets"
+ },
+ {
+  "asset": "check-sbti-approved-target.webp",
+  "author": "Alicia Fagerving",
+  "source": "https://commons.wikimedia.org/wiki/File%3ACard_catalog_John_Rylands_Library_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "date": "2018-01-29",
+  "descriptionKo": "영국 맨체스터 존 라일랜즈 도서관의 목록 카드 서랍",
+  "descriptionEn": "Card catalog drawers at the John Rylands Library in Manchester, UK",
+  "usedOn": "posts/check-sbti-approved-target"
  }
 ]
