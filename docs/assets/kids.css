@@ -19,7 +19,7 @@ body.kids a{ color:var(--k-green-dark) }
 /* 상단 바 */
 .kids-topbar{ background:var(--k-green-dark); color:#eef6ee; font-size:13px }
 .kids-topbar .wrap{ display:flex; justify-content:space-between; align-items:center; gap:12px; padding:8px 0 }
-.kids-topbar a{ color:#eef6ee; text-decoration:none }
+body.kids .kids-topbar a{ color:#eef6ee; text-decoration:none }
 .kids-topbar a:hover{ text-decoration:underline }
 
 /* 제호(nameplate) + 마스코트 */
