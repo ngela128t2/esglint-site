@@ -552,5 +552,16 @@
   "descriptionKo": "흰색 사과 절단기에 놓인 조각 사과",
   "descriptionEn": "An apple cut into wedges in a white apple slicer",
   "usedOn": "kids/check-our-lunch-notes"
+ },
+ {
+  "asset": "emissions-assurance-records.webp",
+  "author": "RadRafe",
+  "source": "https://commons.wikimedia.org/wiki/File:Gas_meter_indicator.jpg",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+  "date": "2005-05-29",
+  "descriptionKo": "숫자 표시창과 원형 눈금이 보이는 가스 적산계",
+  "descriptionEn": "Gas meter register with numbered rollers and circular dials",
+  "usedOn": "posts/emissions-assurance-records"
  }
 ]

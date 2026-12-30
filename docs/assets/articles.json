@@ -1,5 +1,32 @@
 [
  {
+  "slug": "emissions-assurance-records",
+  "ts": "2026-12-30T14:11",
+  "img": "emissions-assurance-records.webp",
+  "ko": {
+   "kicker": [
+    "공시",
+    "지속가능성 인증"
+   ],
+   "cat": "공시 · 지속가능성 인증",
+   "title": "공시한 배출량에서 원자료까지 거슬러 올라갈 수 있을까",
+   "lead": "공시 합계에서 원자료로 내려가 계산을 확인하고, 원자료에서 합계로 올라가 누락을 찾는다.",
+   "desc": "배출량 공시를 인증받기 전에 산정 근거와 변경 이력을 연결하는 방법을 가상의 연료 사용 기록으로 살펴본다.",
+   "date": "2026.12.30"
+  },
+  "en": {
+   "kicker": [
+    "Disclosure",
+    "Sustainability assurance"
+   ],
+   "cat": "Disclosure · Sustainability assurance",
+   "title": "Can you trace reported emissions back to the source records?",
+   "lead": "Work back from the disclosed total to check the calculation, then trace source records forward to look for omissions.",
+   "desc": "A fictional fuel example shows how to connect emissions disclosures to source records, calculation inputs and changes before assurance.",
+   "date": "30 Dec 2026"
+  }
+ },
+ {
   "slug": "revised-comparative-figures",
   "ts": "2026-12-30T09:26",
   "img": "revised-comparative-figures.webp",
