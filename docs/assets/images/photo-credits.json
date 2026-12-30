@@ -574,5 +574,16 @@
   "descriptionKo": "영국 채텀 드릴 홀 도서관의 벽 옆에 줄지어 놓인 빈 자전거 거치대",
   "descriptionEn": "A row of empty bike racks beside a wall at the Drill Hall Library in Chatham, England",
   "usedOn": "kids/share-our-bike-goal"
+ },
+ {
+  "asset": "missed-climate-milestone.webp",
+  "author": "NatFee",
+  "source": "https://commons.wikimedia.org/wiki/File:Cypress_Creek_solar_farm_20231022_0025.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "date": "2023-10-22",
+  "descriptionKo": "사이프러스 크리크 태양광 발전소의 지상에 줄지어 설치된 패널",
+  "descriptionEn": "Rows of ground-mounted panels at Cypress Creek solar farm",
+  "usedOn": "posts/missed-climate-milestone"
  }
 ]

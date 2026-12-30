@@ -1,5 +1,32 @@
 [
  {
+  "slug": "missed-climate-milestone",
+  "ts": "2026-12-30T19:11",
+  "img": "missed-climate-milestone.webp",
+  "ko": {
+   "kicker": [
+    "공시",
+    "목표 신뢰성"
+   ],
+   "cat": "공시 · 목표 신뢰성",
+   "title": "기후 중간목표를 놓쳤다면, 다음 공시에서 무엇을 읽을까",
+   "lead": "새 목표가 나오면 이전 목표의 마감일과 그날까지의 실적부터 확인한다.",
+   "desc": "기한이 지난 기후 중간목표의 실적과 새 목표를 나란히 놓고, 미달 원인과 수정 이유, 후속 공시에서 빠진 목표를 살피는 법을 익힌다.",
+   "date": "2026.12.30"
+  },
+  "en": {
+   "kicker": [
+    "Disclosure",
+    "Target credibility"
+   ],
+   "cat": "Disclosure · Target credibility",
+   "title": "What should the next disclosure show after a missed climate milestone?",
+   "lead": "When a new target appears, find the previous deadline and the result at that date first.",
+   "desc": "Compare the result at the original climate deadline with the new target. Look for reasons for the shortfall and revision, and follow up on missing targets.",
+   "date": "30 Dec 2026"
+  }
+ },
+ {
   "slug": "emissions-assurance-records",
   "ts": "2026-12-30T14:11",
   "img": "emissions-assurance-records.webp",
