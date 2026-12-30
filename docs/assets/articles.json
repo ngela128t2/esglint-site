@@ -1,5 +1,32 @@
 [
  {
+  "slug": "revised-comparative-figures",
+  "ts": "2026-12-30T09:26",
+  "img": "revised-comparative-figures.webp",
+  "ko": {
+   "kicker": [
+    "공시",
+    "비교정보"
+   ],
+   "cat": "공시 · 비교정보",
+   "title": "지난해 공시한 숫자가 올해 보고서에서 바뀌었다면",
+   "lead": "작년 보고서의 수치, 올해 보고서에 실린 작년 수치, 올해 수치를 차례로 놓고 보면 무엇이 바뀌었는지 보인다.",
+   "desc": "IFRS S1을 기준으로 새 정보에 따른 추정치 갱신과 중요한 과거기간 오류의 정정을 구분하고, 비교정보에서 수치와 수정 이유를 확인한다.",
+   "date": "2026.12.30"
+  },
+  "en": {
+   "kicker": [
+    "Disclosure",
+    "Comparative information"
+   ],
+   "cat": "Disclosure · Comparative information",
+   "title": "When last year’s figures change in this year’s report",
+   "lead": "Put last year’s published figure, this year’s comparative for last year and this year’s result side by side to see what changed.",
+   "desc": "Use IFRS S1 to distinguish an estimate updated with new information from the correction of a material prior-period error, and check the figures and reasons for revisions.",
+   "date": "30 Dec 2026"
+  }
+ },
+ {
   "slug": "check-sbti-approved-target",
   "ts": "2026-12-29T16",
   "img": "check-sbti-approved-target.webp",

@@ -519,5 +519,16 @@
   "descriptionKo": "영국 맨체스터 존 라일랜즈 도서관의 목록 카드 서랍",
   "descriptionEn": "Card catalog drawers at the John Rylands Library in Manchester, UK",
   "usedOn": "posts/check-sbti-approved-target"
+ },
+ {
+  "asset": "revised-comparative-figures.webp",
+  "author": "Ian Calderwood",
+  "source": "https://commons.wikimedia.org/wiki/File:The_weighbridge_at_Mercaston_Quarry_-_geograph.org.uk_-_7964454.jpg",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "date": "2025-01-25",
+  "descriptionKo": "머캐스턴 채석장의 차량 계근대와 계근실",
+  "descriptionEn": "Vehicle weighbridge and weigh office at Mercaston Quarry",
+  "usedOn": "posts/revised-comparative-figures"
  }
 ]
