@@ -9,6 +9,7 @@
     { slug: 'where-water-goes', label: 'Where Does Water Go After It Drains?', color: '#287ba1' },
     { slug: 'is-it-really-green', label: 'Is It Really Good for the Planet?', color: '#1f8a4c' },
     { slug: 'why-many-living-things', label: 'Why Do We Need So Many Kinds of Life?', color: '#1f8a4c' },
+    { slug: 'why-forests-matter', label: 'Why Do Forests Matter?', color: '#2f8f54' },
     { slug: 'can-trees-cancel-carbon', label: 'Can Planting Trees Cancel Out Our Emissions?', color: '#397346' },
     { slug: 'make-clothes-last-longer', label: 'How Can We Make Clothes Last Longer?', color: '#975415' },
     { slug: 'climate-promise-needs-plan', label: 'Why Does a Climate Promise Need a Plan?', color: '#765095' },
