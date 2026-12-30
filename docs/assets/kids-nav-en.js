@@ -8,6 +8,11 @@
     { slug: 'food-waste-and-earth', label: 'What Happens to Food We Throw Away?', color: '#975415' },
     { slug: 'where-water-goes', label: 'Where Does Water Go After It Drains?', color: '#287ba1' },
     { slug: 'is-it-really-green', label: 'Is It Really Good for the Planet?', color: '#1f8a4c' },
+    { slug: 'why-many-living-things', label: 'Why Do We Need So Many Kinds of Life?', color: '#1f8a4c' },
+    { slug: 'can-trees-cancel-carbon', label: 'Can Planting Trees Cancel Out Our Emissions?', color: '#397346' },
+    { slug: 'make-clothes-last-longer', label: 'How Can We Make Clothes Last Longer?', color: '#975415' },
+    { slug: 'climate-promise-needs-plan', label: 'Why Does a Climate Promise Need a Plan?', color: '#765095' },
+    { slug: 'fair-starting-line-for-waste', label: 'How Can We Tell If Our Class Made Less Waste?', color: '#25669a' },
     { slug: 'correct-our-waste-record', label: 'What If We Wrote Down the Wrong Number?', color: '#35765b' }
   ];
   const main = document.querySelector('main');
@@ -51,4 +56,10 @@
   rail.append(heading, trail);
   main.before(shell);
   shell.append(rail, main);
+
+  // On narrow screens the trail scrolls sideways, so start at the open story.
+  const here = trail.querySelector('.current');
+  if (here && trail.scrollWidth > trail.clientWidth) {
+    trail.scrollLeft = here.offsetLeft - (trail.clientWidth - here.offsetWidth) / 2;
+  }
 })();
