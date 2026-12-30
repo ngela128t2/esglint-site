@@ -2,7 +2,12 @@
   const topics = [
     { slug: 'what-is-esg', label: 'What Is ESG?', color: '#1f8a4c' },
     { slug: 'plastic-triangle', label: 'What Do the Numbers on Plastic Mean?', color: '#25669a' },
-    { slug: 'carbon-footprint', label: 'What Is a Carbon Footprint?', color: '#975415' }
+    { slug: 'carbon-footprint', label: 'What Is a Carbon Footprint?', color: '#975415' },
+    { slug: 'where-electricity-comes-from', label: 'Where Does Electricity Come From?', color: '#25669a' },
+    { slug: 'why-earth-is-warming', label: 'Why Is Earth Getting Warmer?', color: '#a34334' },
+    { slug: 'food-waste-and-earth', label: 'What Happens to Food We Throw Away?', color: '#975415' },
+    { slug: 'where-water-goes', label: 'Where Does Water Go After It Drains?', color: '#287ba1' },
+    { slug: 'is-it-really-green', label: 'Is It Really Good for the Planet?', color: '#1f8a4c' }
   ];
   const main = document.querySelector('main');
   const currentPage = document.body.dataset.page;
