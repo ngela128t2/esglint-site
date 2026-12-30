@@ -13,6 +13,11 @@
     { slug: 'make-clothes-last-longer', label: 'How Can We Make Clothes Last Longer?', color: '#975415' },
     { slug: 'climate-promise-needs-plan', label: 'Why Does a Climate Promise Need a Plan?', color: '#765095' },
     { slug: 'fair-starting-line-for-waste', label: 'How Can We Tell If Our Class Made Less Waste?', color: '#25669a' },
+    { slug: 'what-counts-in-waste-goal', label: 'What Counts Toward a Waste Goal?', color: '#397346' },
+    { slug: 'check-our-cup-goal', label: 'Are We On Track to Use Fewer Cups?', color: '#287ba1' },
+    { slug: 'plan-check-or-result-check', label: 'Are We Checking the Plan or the Results?', color: '#765095' },
+    { slug: 'paper-per-worksheet', label: 'Why Did We Use More Paper After Printing on Both Sides?', color: '#526a89' },
+    { slug: 'measured-or-estimated-water', label: 'Did We Measure the Water or Estimate It?', color: '#25669a' },
     { slug: 'correct-our-waste-record', label: 'What If We Wrote Down the Wrong Number?', color: '#35765b' }
   ];
   const main = document.querySelector('main');
