@@ -7,7 +7,8 @@
     { slug: 'why-earth-is-warming', label: 'Why Is Earth Getting Warmer?', color: '#a34334' },
     { slug: 'food-waste-and-earth', label: 'What Happens to Food We Throw Away?', color: '#975415' },
     { slug: 'where-water-goes', label: 'Where Does Water Go After It Drains?', color: '#287ba1' },
-    { slug: 'is-it-really-green', label: 'Is It Really Good for the Planet?', color: '#1f8a4c' }
+    { slug: 'is-it-really-green', label: 'Is It Really Good for the Planet?', color: '#1f8a4c' },
+    { slug: 'correct-our-waste-record', label: 'What If We Wrote Down the Wrong Number?', color: '#35765b' }
   ];
   const main = document.querySelector('main');
   const currentPage = document.body.dataset.page;
