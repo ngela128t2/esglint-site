@@ -541,5 +541,16 @@
   "descriptionKo": "모눈종이 표에 다섯 개씩 묶어 그린 파란 막대 표시",
   "descriptionEn": "Blue tally marks grouped in fives in a table on graph paper",
   "usedOn": "kids/correct-our-waste-record"
+ },
+ {
+  "asset": "check-our-lunch-notes.webp",
+  "author": "Kskhh",
+  "source": "https://commons.wikimedia.org/wiki/File:An_Apple_Slicer.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "date": "2013-12-04",
+  "descriptionKo": "흰색 사과 절단기에 놓인 조각 사과",
+  "descriptionEn": "An apple cut into wedges in a white apple slicer",
+  "usedOn": "kids/check-our-lunch-notes"
  }
 ]

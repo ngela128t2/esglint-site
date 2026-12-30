@@ -26,7 +26,8 @@
     { page: 'kids-plan-check-or-result-check', href: 'plan-check-or-result-check.html', t: '계획 검사와 결과 확인', color: '#8b70b5', live: true },
     { page: 'kids-paper-per-worksheet', href: 'paper-per-worksheet.html', t: '양면인데 왜 종이를 더 썼을까?', color: '#4b86c6', live: true },
     { page: 'kids-measured-or-estimated-water', href: 'measured-or-estimated-water.html', t: '남은 물, 직접 재기와 어림하기', color: '#287ba1', live: true },
-    { page: 'kids-correct-our-waste-record', href: 'correct-our-waste-record.html', t: '틀린 숫자, 어떻게 고칠까?', color: '#35765b', live: true }
+    { page: 'kids-correct-our-waste-record', href: 'correct-our-waste-record.html', t: '틀린 숫자, 어떻게 고칠까?', color: '#35765b', live: true },
+    { page: 'kids-check-our-lunch-notes', href: 'check-our-lunch-notes.html', t: '친구도 우리 반 잔반 기록을 확인할 수 있을까?', color: '#397346', live: true }
   ];
 
   var stops = TOPICS.map(function (x) {

@@ -19,7 +19,8 @@
     { slug: 'plan-check-or-result-check', label: 'Are We Checking the Plan or the Results?', color: '#765095' },
     { slug: 'paper-per-worksheet', label: 'Why Did We Use More Paper After Printing on Both Sides?', color: '#526a89' },
     { slug: 'measured-or-estimated-water', label: 'Did We Measure the Water or Estimate It?', color: '#25669a' },
-    { slug: 'correct-our-waste-record', label: 'What If We Wrote Down the Wrong Number?', color: '#35765b' }
+    { slug: 'correct-our-waste-record', label: 'What If We Wrote Down the Wrong Number?', color: '#35765b' },
+    { slug: 'check-our-lunch-notes', label: 'Could a Friend Check Your Lunch Waste Notes?', color: '#397346' }
   ];
   const main = document.querySelector('main');
   const currentPage = document.body.dataset.page;
