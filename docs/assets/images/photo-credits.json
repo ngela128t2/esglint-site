@@ -563,5 +563,16 @@
   "descriptionKo": "숫자 표시창과 원형 눈금이 보이는 가스 적산계",
   "descriptionEn": "Gas meter register with numbered rollers and circular dials",
   "usedOn": "posts/emissions-assurance-records"
+ },
+ {
+  "asset": "share-our-bike-goal.webp",
+  "author": "David Anstiss",
+  "source": "https://commons.wikimedia.org/wiki/File:Bicycle_Racks,_Drill_Hall_Library_-_geograph.org.uk_-_2592795.jpg",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "date": "2011-09-09",
+  "descriptionKo": "영국 채텀 드릴 홀 도서관의 벽 옆에 줄지어 놓인 빈 자전거 거치대",
+  "descriptionEn": "A row of empty bike racks beside a wall at the Drill Hall Library in Chatham, England",
+  "usedOn": "kids/share-our-bike-goal"
  }
 ]
